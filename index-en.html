@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Dar Al-Hedaya Academy for Qur’an memorization, Tajweed, Ijazah (Hafs), Qira’at, scientific courses, and organized Hajj & Umrah services for the guests of Allah.">
+    <meta name="keywords" content="Quran memorization, Tajweed, Ijazah Hafs, Qiraat, Noor Al-Bayan, Illustrated Tajweed, Teacher Preparation, Al-Jazariyyah, Tuhfat Al-Atfal, Hajj, Umrah, Dar Al-Hedaya Academy">
+    <meta name="author" content="AAA Hub">
+
+    <meta property="og:title" content="Dar Al-Hedaya Academy - Qur’an Education & Pilgrims Services">
+    <meta property="og:description" content="Programs for adults and children (+5): memorization, revision, Ijazah (Hafs), Qira’at, scientific courses, and complete Hajj & Umrah services.">
+    <meta property="og:type" content="website">
+
+    <title>Dar Al-Hedaya Academy | Qur’an Education & Pilgrims Services</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         LOADING SCREEN
+         ═══════════════════════════════════════════════════════════════════ -->
+    <div class="loading-screen">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">Loading...</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         NAVIGATION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <nav id="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Dar Al-Hedaya Academy Logo">
+        </div>
+
+        <div class="nav-links">
+            <a href="index-en.html" class="active">Home</a>
+            <a href="services-en.html">Services</a>
+            <a href="packages-en.html">Packages</a>
+            <a href="about-en.html">About Us</a>
+            <a href="team-en.html">Our Team</a>
+            <a href="gallery-en.html">Gallery</a>
+            <a href="faq-en.html">FAQ</a>
+            <a href="contact-en.html">Contact</a>
+        </div>
+
+        <div class="nav-controls">
+            <button class="icon-btn" id="theme-toggle" title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="icon-btn" onclick="switchLanguage('ar')" title="العربية">
+                <i class="fas fa-language"></i>
+            </button>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         HERO SECTION - VIDEO BACKGROUND
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="hero-video-container">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-video.mp4" type="video/mp4">
+            Your browser does not support video
+        </video>
+
+        <div class="hero-overlay">
+            <h1>Dar Al-Hedaya Academy</h1>
+            <p>A Light That Guides… Qur’an Education, Tajweed, and Serving the Guests of Allah</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn-primary">
+                    <i class="fas fa-book-quran"></i> Explore Our Services
+                </a>
+                <a href="contact-en.html" class="btn-secondary">
+                    <i class="fas fa-phone"></i> Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         ABOUT SECTION - WHO WE ARE
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="section-alt">
+        <div class="section-title">
+            <h2>About Us</h2>
+            <p>Our mission: excellent Qur’an education… and premium care for pilgrims</p>
+        </div>
+
+        <div class="about-content" style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
+            <div class="about-text">
+                <h3 style="font-size: 2rem; margin-bottom: 20px; color: var(--secondary);">
+                    <i class="fas fa-mosque"></i> Our Vision
+                </h3>
+                <p style="font-size: 1.1rem; line-height: 2; color: var(--text-main); margin-bottom: 25px;">
+                    We aim to be a trusted beacon in teaching the Holy Qur’an and Tajweed through clear learning tracks for adults and children (+5 years),
+                    with progressive scientific courses, alongside organized Hajj & Umrah services for the guests of Allah.
+                </p>
+
+                <h3 style="font-size: 2rem; margin-bottom: 20px; color: var(--secondary);">
+                    <i class="fas fa-bullseye"></i> Our Mission
+                </h3>
+                <p style="font-size: 1.1rem; line-height: 2; color: var(--text-main); margin-bottom: 25px;">
+                    Providing Qur’anic education that combines mastery and continuous follow-up
+                    (Memorization – Revision & Reinforcement – Ijazah in Hafs – Qira’at),
+                    and facilitating Hajj & Umrah services with excellent organization and care.
+                </p>
+
+                <a href="about-en.html" class="btn-outline">
+                    <i class="fas fa-info-circle"></i> Learn More
+                </a>
+            </div>
+
+            <div class="about-features">
+                <div class="feature-box" style="background: var(--bg-card); padding: 30px; border-radius: 20px; margin-bottom: 25px; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 70px; height: 70px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 2rem; color: white; flex-shrink: 0;">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.3rem; margin-bottom: 8px; color: var(--text-main);">Academic Supervision & Ijazah</h4>
+                            <p style="color: var(--text-muted);">Tracks: Memorization • Revision • Ijazah (Hafs) • Qira’at</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature-box" style="background: var(--bg-card); padding: 30px; border-radius: 20px; margin-bottom: 25px; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 70px; height: 70px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 2rem; color: white; flex-shrink: 0;">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.3rem; margin-bottom: 8px; color: var(--text-main);">Children (+5 Years)</h4>
+                            <p style="color: var(--text-muted);">Memorization + educational/behavioral programs</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature-box" style="background: var(--bg-card); padding: 30px; border-radius: 20px; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 70px; height: 70px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 2rem; color: white; flex-shrink: 0;">
+                            <i class="fas fa-kaaba"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.3rem; margin-bottom: 8px; color: var(--text-main);">Hajj & Umrah</h4>
+                            <p style="color: var(--text-muted);">Complete pilgrims services with organized care</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         STATISTICS SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <i class="fas fa-user-graduate"></i>
+                <div class="stat-number" data-target="500">0+</div>
+                <div class="stat-label">Students</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-users"></i>
+                <div class="stat-number" data-target="1200">0+</div>
+                <div class="stat-label">Pilgrims</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <div class="stat-number" data-target="25">0+</div>
+                <div class="stat-label">Teachers</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-calendar-alt"></i>
+                <div class="stat-number" data-target="10">0+</div>
+                <div class="stat-label">Years of Experience</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         SERVICES SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section id="services">
+        <div class="section-title">
+            <h2>Our Services</h2>
+            <p>Two core services… with clear tracks and organized details</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Service 1: Quran -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-book-quran"></i>
+                </div>
+                <h3>Qur’an Services</h3>
+                <p>Memorization, Tajweed, and structured tracks for adults (men/women) and children (+5 years), plus scientific courses for everyone.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Qur’an Services')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-quran')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 2: Hajj & Umrah -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-kaaba"></i>
+                </div>
+                <h3>Hajj & Umrah Services</h3>
+                <p>Complete services for pilgrims with organized support, guidance, and follow-up throughout the journey.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Hajj & Umrah Services')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-hajj')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <a href="services-en.html" class="btn-primary">
+                <i class="fas fa-list"></i> View Service Details
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         WHY CHOOSE US
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="section-alt">
+        <div class="section-title">
+            <h2>Why Dar Al-Hedaya Academy?</h2>
+            <p>Key strengths for Qur’an learning and pilgrims services</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px;">
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">Clear Tracks</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">Memorization – Revision & Reinforcement – Ijazah (Hafs) – Qira’at (by level)</p>
+            </div>
+
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">Flexible Schedule</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">Convenient timings with options depending on the service (on-site/online where available)</p>
+            </div>
+
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">Scientific Courses</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">Noor Al-Bayan • Illustrated Tajweed • Teacher Preparation • Al-Jazariyyah • Tuhfat Al-Atfal</p>
+            </div>
+
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">Continuous Follow-up</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">Regular follow-up for memorization and revision with periodic level assessment</p>
+            </div>
+
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-child"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">Special Care for Children</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">Age-appropriate program (+5 years) with supportive educational courses</p>
+            </div>
+
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">Pilgrims Care</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">Organized Hajj & Umrah services with attention to comfort and details</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         CTA SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section style="background: var(--gradient-primary); padding: 80px 8%; text-align: center; color: white;">
+        <h2 style="font-family: 'Amiri', serif; font-size: 3rem; margin-bottom: 20px;">Start Your Journey Today</h2>
+        <p style="font-size: 1.3rem; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">
+            Choose the service that fits you… and contact us to prepare your learning track or travel program.
+        </p>
+        <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+            <a href="contact-en.html" class="btn-primary">
+                <i class="fas fa-pen"></i> Register Now
+            </a>
+            <a href="services-en.html" class="btn-secondary">
+                <i class="fas fa-list"></i> Service Details
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         MODALS - SERVICE DETAILS
+         ═══════════════════════════════════════════════════════════════════ -->
+
+    <!-- Modal: Quran (Updated to your real tracks) -->
+    <div class="modal" id="modal-quran">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-book-quran"></i> Qur’an Services</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>We provide clear Qur’anic learning tracks for all levels:</p>
+
+                <ul>
+                    <li><strong>Adults Memorization</strong> (Men / Women):</li>
+                    <li>Memorization</li>
+                    <li>Revision & Reinforcement</li>
+                    <li>Ijazah in Hafs ‘an ‘Asim (for eligible students)</li>
+                    <li>Qira’at (for advanced learners)</li>
+
+                    <li style="margin-top:10px;"><strong>Children Memorization</strong> (+5 years):</li>
+                    <li>Age-appropriate memorization program</li>
+                    <li>Educational/behavioral supportive courses</li>
+
+                    <li style="margin-top:10px;"><strong>Scientific Courses (for everyone):</strong></li>
+                    <li>Noor Al-Bayan</li>
+                    <li>Illustrated Tajweed</li>
+                    <li>Teacher Preparation</li>
+                    <li>Al-Jazariyyah</li>
+                    <li>Tuhfat Al-Atfal</li>
+                </ul>
+
+                <p style="margin-top:14px; color: var(--text-muted); line-height:1.9;">
+                    When requesting the service, you can add your <strong>previous memorization</strong> (number of Juz’) to help us place you accurately.
+                </p>
+
+                <button class="btn-primary" onclick="requestService('Qur’an Services')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Request Service Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Hajj & Umrah (Kept shape, updated content) -->
+    <div class="modal" id="modal-hajj">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-kaaba"></i> Hajj & Umrah Services</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Complete services for the guests of Allah with organized support:</p>
+                <ul>
+                    <li>Trip preparation and coordination (based on available packages)</li>
+                    <li>Pre-travel guidance and checklist</li>
+                    <li>Support and follow-up during the journey</li>
+                    <li>Organized programs and needed services for comfort</li>
+                    <li>Fast contact support via phone and WhatsApp</li>
+                </ul>
+
+                <button class="btn-primary" onclick="requestService('Hajj & Umrah Services')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Request Service Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════════════════════════════ -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About the Academy</h3>
+                <p>
+                    Dar Al-Hedaya Academy provides Qur’an memorization and Tajweed with clear tracks for adults and children (+5 years),
+                    scientific courses, and organized Hajj & Umrah services for pilgrims.
+                </p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1ByHibZ3Ei/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1BeixxAM49/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/201023231780" target="_blank" class="social-icon" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index-en.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="services-en.html"><i class="fas fa-hands-helping"></i> Services</a></li>
+                    <li><a href="packages-en.html"><i class="fas fa-tags"></i> Packages</a></li>
+                    <li><a href="about-en.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="team-en.html"><i class="fas fa-users"></i> Our Team</a></li>
+                    <li><a href="faq-en.html"><i class="fas fa-circle-question"></i> FAQ</a></li>
+                    <li><a href="contact-en.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="services-en.html#quran"><i class="fas fa-book-quran"></i> Qur’an Services</a></li>
+                    <li><a href="services-en.html#hajj"><i class="fas fa-kaaba"></i> Hajj & Umrah</a></li>
+                    <li><a href="services-en.html#courses"><i class="fas fa-layer-group"></i> Scientific Courses</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul class="footer-links">
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201023231780">01023231780</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201118330582">01118330582</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:anawbs028@gmail.com">anawbs028@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>All Rights Reserved &copy; 2026 Dar Al-Hedaya Academy | Designed & Developed by
+                <a href="https://aaahub.online" target="_blank">AAA Hub</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Frequently Asked Questions about Dar Al-Hedaya Academy - Qur’an memorization, scientific courses, and Hajj & Umrah services">
+    <meta name="keywords" content="FAQ, Dar Al-Hedaya Academy, Quran memorization, Tajweed, Ijazah, Qiraat, Scientific Courses, Hajj, Umrah">
+    <meta name="author" content="AAA Hub">
+    <title>FAQ | Dar Al-Hedaya Academy</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         LOADING SCREEN
+         ═══════════════════════════════════════════════════════════════════ -->
+    <div class="loading-screen">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">Loading...</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         NAVIGATION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <nav id="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Dar Al-Hedaya Academy Logo">
+        </div>
+
+        <div class="nav-links">
+            <a href="index-en.html">Home</a>
+            <a href="services-en.html">Services</a>
+            <a href="packages-en.html">Packages</a>
+            <a href="about-en.html">About Us</a>
+            <a href="team-en.html">Our Team</a>
+            <a href="gallery-en.html">Gallery</a>
+            <a href="faq-en.html" class="active">FAQ</a>
+            <a href="contact-en.html">Contact</a>
+        </div>
+
+        <div class="nav-controls">
+            <button class="icon-btn" id="theme-toggle" title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="icon-btn" onclick="switchLanguage('ar')" title="العربية">
+                <i class="fas fa-language"></i>
+            </button>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         HERO SECTION - VIDEO BACKGROUND
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="hero-video-container">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-video.mp4" type="video/mp4">
+            Your browser does not support the video
+        </video>
+        
+        <div class="hero-overlay">
+            <h1>Frequently Asked Questions</h1>
+            <p>Answers to the most common questions about our services and programs</p>
+            <div class="hero-buttons">
+                <a href="#faq-section" class="btn-primary">
+                    <i class="fas fa-question-circle"></i> Browse Questions
+                </a>
+                <a href="contact-en.html" class="btn-secondary">
+                    <i class="fas fa-phone"></i> Ask a New Question
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         SEARCH BOX
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="section-alt">
+        <div style="max-width: 700px; margin: 0 auto; text-align: center;">
+            <h2 style="font-size: 2rem; margin-bottom: 20px; color: var(--text-main);">
+                <i class="fas fa-search"></i> Search Your Question
+            </h2>
+            <div style="position: relative;">
+                <input type="text" id="faqSearch" placeholder="Type a keyword to search..."
+                    style="width: 100%; padding: 18px 20px 18px 60px; border: 2px solid var(--bg-section); border-radius: 50px; font-size: 1.1rem; background: var(--bg-card); color: var(--text-main); transition: var(--transition-fast);">
+                <i class="fas fa-search" style="position: absolute; right: 25px; top: 50%; transform: translateY(-50%); font-size: 1.3rem; color: var(--text-muted);"></i>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         FAQ CATEGORIES
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section>
+        <div class="section-title">
+            <h2>Choose a Category</h2>
+            <p>Browse questions by topic</p>
+        </div>
+
+        <div style="display: flex; gap: 15px; justify-content: center; flex-wrap: wrap; margin-bottom: 50px;">
+            <button class="category-btn active" onclick="filterFAQ('all', event)" style="padding: 12px 30px; border: 2px solid var(--secondary); background: var(--secondary); color: white; border-radius: 25px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: var(--transition-fast);">
+                <i class="fas fa-th"></i> All
+            </button>
+            <button class="category-btn" onclick="filterFAQ('quran', event)" style="padding: 12px 30px; border: 2px solid var(--secondary); background: transparent; color: var(--text-main); border-radius: 25px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: var(--transition-fast);">
+                <i class="fas fa-book-quran"></i> Qur’an Memorization
+            </button>
+            <button class="category-btn" onclick="filterFAQ('hajj', event)" style="padding: 12px 30px; border: 2px solid var(--secondary); background: transparent; color: var(--text-main); border-radius: 25px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: var(--transition-fast);">
+                <i class="fas fa-kaaba"></i> Hajj & Umrah
+            </button>
+            <button class="category-btn" onclick="filterFAQ('payment', event)" style="padding: 12px 30px; border: 2px solid var(--secondary); background: transparent; color: var(--text-main); border-radius: 25px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: var(--transition-fast);">
+                <i class="fas fa-credit-card"></i> Payment & Pricing
+            </button>
+            <button class="category-btn" onclick="filterFAQ('general', event)" style="padding: 12px 30px; border: 2px solid var(--secondary); background: transparent; color: var(--text-main); border-radius: 25px; font-size: 1.1rem; font-weight: 600; cursor: pointer; transition: var(--transition-fast);">
+                <i class="fas fa-info-circle"></i> General
+            </button>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         FAQ ACCORDION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section id="faq-section" class="section-alt">
+        <div style="max-width: 900px; margin: 0 auto;">
+
+            <!-- =========================
+                 (1) QURAN - 20 Qs
+                 ========================= -->
+
+            <!-- 1 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        How can I register for the Qur’an memorization circles?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Registration is done by contacting us at <strong>01023231780</strong> or <strong>01118330582</strong> or via WhatsApp, then we set a simple level assessment to place you in the right track.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 2 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Is memorization available for adults and children?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. We offer programs for <strong>adults</strong> (men/women) and programs for <strong>children aged 5+ years</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 3 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Are adult classes separated for men and women?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. Adult memorization is divided into two tracks: <strong>Men</strong> and <strong>Women</strong> to ensure comfort and privacy.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 4 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        What are the adult memorization tracks (men/women)?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Adult tracks include: <strong>Memorization</strong>, <strong>Revision & consolidation</strong>, <strong>Ijazah (Hafs)</strong>, and <strong>Qira’at</strong> (based on the student’s level).
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 5 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Is there a placement test before starting?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. We conduct a simple assessment of recitation and previous memorization to place you in the most suitable track: memorization, revision, consolidation, ijazah, or qira’at.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        I have memorized some parts—do I need to start from the beginning?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Not necessarily. We ask about <strong>your previous memorization (how many juz’)</strong>, assess consolidation, then build a plan: revision/consolidation + continued memorization.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 7 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Is there a track for revision and consolidation only?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. There is a dedicated track for <strong>revision and consolidation</strong> for those who have memorized large portions and want stronger accuracy and mastery.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 8 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Is there a track for Ijazah in Hafs ‘an ‘Asim?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. There is a special track for <strong>Ijazah (Hafs)</strong> for students who have completed memorization and mastered tajweed and recitation, after a level evaluation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 9 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Do you offer a Qira’at track?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. A Qira’at track is available <strong>based on the student’s readiness</strong> after strong memorization, tajweed mastery, and serious commitment.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 10 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        What scientific courses do you offer?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Courses include: <strong>Noor Al-Bayan</strong>, <strong>Illustrated Tajweed</strong>, <strong>Teacher Preparation</strong>, <strong>Al-Jazariyyah</strong>, and <strong>Tuhfat Al-Atfal</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 11 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Are the scientific courses available for everyone?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. Scientific courses are <strong>open to everyone</strong>, whether you are in the memorization program or not.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 12 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        What is the children’s program (5+ years)?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            For children, we provide a gradual memorization and recitation program, along with <strong>educational/behavioral sessions</strong> that support commitment and motivation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 13 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Do you teach tajweed and correct recitation?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. Tajweed and recitation correction are included within our memorization tracks, and we also offer the <strong>Illustrated Tajweed</strong> course for clear foundations.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 14 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Do you have flexible schedules?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. Scheduling is organized based on the category (adults/children) and commitment ability, and details are confirmed during registration.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 15 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Are sessions individual or group-based?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            It depends on the program and level: it can be a <strong>circle</strong> or <strong>closer to individual follow-up</strong> in some stages. Details are discussed upon registration.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 16 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Is there follow-up for memorization and revision?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. There is continuous follow-up for memorization, revision, and consolidation, and the plan is tailored to the student’s level and previous memorization.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 17 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Can I join scientific courses without memorization?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. Scientific courses are open to everyone even if you are not enrolled in memorization.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 18 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Do you have a teacher preparation course?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. Our scientific courses include <strong>Teacher Preparation</strong>, suitable for those who want to develop their teaching skills.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 19 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        What are the requirements to join the Ijazah track?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Typically: completing memorization (or most of it), strong tajweed and recitation, and commitment to a strong revision plan before starting—after a level evaluation.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 20 -->
+            <div class="faq-item quran" data-category="quran" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-book-quran" style="color: var(--secondary); margin-right: 10px;"></i>
+                        How do I choose the right track for me?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            We ask about your goal (memorization/revision/ijazah/qira’at) and your previous memorization, then conduct a simple assessment and recommend the most suitable track.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- =========================
+                 (2) HAJJ - 8 Qs
+                 ========================= -->
+
+            <!-- 21 -->
+            <div class="faq-item hajj" data-category="hajj" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-kaaba" style="color: var(--secondary); margin-right: 10px;"></i>
+                        What Hajj and Umrah services do you provide?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            We provide integrated services for pilgrims, including trip organization, facilitating procedures, guidance, and follow-up depending on the selected package.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 22 -->
+            <div class="faq-item hajj" data-category="hajj" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-kaaba" style="color: var(--secondary); margin-right: 10px;"></i>
+                        How can I book an Umrah or Hajj trip?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Contact us by phone or WhatsApp, and we will send you available details and the steps required to book.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 23 -->
+            <div class="faq-item hajj" data-category="hajj" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-kaaba" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Is there religious guidance during the trip?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. Guidance is available depending on the package to explain the rituals and answer questions during the journey.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 24 -->
+            <div class="faq-item hajj" data-category="hajj" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-kaaba" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Do you offer different packages (economy/premium)?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. Packages vary, and details/prices depend on the season and current availability at the time of booking.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 25 -->
+            <div class="faq-item hajj" data-category="hajj" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-kaaba" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Do you help with preparing required documents?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. We guide you through what’s required step by step based on the trip type and official requirements at that time.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 26 -->
+            <div class="faq-item hajj" data-category="hajj" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-kaaba" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Is there follow-up during the trip?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. We provide organization and follow-up to ensure comfort, smooth transfers, and guidance.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 27 -->
+            <div class="faq-item hajj" data-category="hajj" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-kaaba" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Are Umrah trips available throughout the year?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Umrah is often available across multiple seasons during the year depending on organizers and schedules. Contact us to know what’s available now.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 28 -->
+            <div class="faq-item hajj" data-category="hajj" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-kaaba" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Do you provide tips before traveling for Hajj/Umrah?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. We provide brief guidance for rituals and preparation, and help you with what you need based on your trip type.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- =========================
+                 (3) PAYMENT - 6 Qs
+                 ========================= -->
+
+            <!-- 29 -->
+            <div class="faq-item payment" data-category="payment" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-credit-card" style="color: var(--secondary); margin-right: 10px;"></i>
+                        How can I know pricing and packages?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Pricing varies by program and level (memorization/revision/ijazah/qira’at or Hajj/Umrah trips). Contact us and we will send the available details.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 30 -->
+            <div class="faq-item payment" data-category="payment" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-credit-card" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Is there a discount for family/group registrations?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Discounts may be available in some cases (families/groups) depending on the package—ask us and we will clarify.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 31 -->
+            <div class="faq-item payment" data-category="payment" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-credit-card" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Can I pay in installments?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Installments depend on the package type and season terms—contact us to confirm what’s available.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 32 -->
+            <div class="faq-item payment" data-category="payment" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-credit-card" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Is there a fee for the placement test?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            The placement test is for proper track placement; any fees (if applicable) are clarified when you contact us.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 33 -->
+            <div class="faq-item payment" data-category="payment" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-credit-card" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Can I change my package after registration?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. Tracks/packages can be adjusted if needed based on evaluation and availability, and we will guide you to the best option.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 34 -->
+            <div class="faq-item payment" data-category="payment" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-credit-card" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Do you have a refund/cancellation policy?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Refund/cancellation policies vary by service (memorization/course/Hajj/Umrah). Contact us and we will explain the policy for your requested service.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+
+            <!-- =========================
+                 (4) GENERAL - 6 Qs
+                 ========================= -->
+
+            <!-- 35 -->
+            <div class="faq-item general" data-category="general" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-info-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                        What are your contact hours?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            You can contact us anytime by phone or WhatsApp, and we will reply as soon as possible.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 36 -->
+            <div class="faq-item general" data-category="general" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-info-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Do you have an “Our Team” page with full details?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. There is an Our Team section, and when you click on each person you can view <strong>their full details</strong> in a modal window.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 37 -->
+            <div class="faq-item general" data-category="general" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-info-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Can I contact you via email?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes, via email: <strong>anawbs028@gmail.com</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 38 -->
+            <div class="faq-item general" data-category="general" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-info-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Do you have social media pages?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. We have two Facebook pages—follow us using the footer icons on the website.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 39 -->
+            <div class="faq-item general" data-category="general" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-info-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                        I didn’t find my question—what should I do?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Contact us via the <strong>Contact</strong> page or WhatsApp, and we will reply quickly.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 40 -->
+            <div class="faq-item general" data-category="general" style="background: var(--bg-card); margin-bottom: 20px; border-radius: 15px; overflow: hidden; box-shadow: var(--shadow-sm); transition: var(--transition-fast);">
+                <div class="faq-question" onclick="toggleFAQ(this)" style="padding: 25px; cursor: pointer; display: flex; justify-content: space-between; align-items: center; background: var(--bg-card); transition: var(--transition-fast);">
+                    <h3 style="font-size: 1.3rem; color: var(--text-main); margin: 0; flex: 1;">
+                        <i class="fas fa-info-circle" style="color: var(--secondary); margin-right: 10px;"></i>
+                        Can I register or book via WhatsApp?
+                    </h3>
+                    <i class="fas fa-chevron-down" style="font-size: 1.2rem; color: var(--secondary); transition: var(--transition-fast);"></i>
+                </div>
+                <div class="faq-answer" style="max-height: 0; overflow: hidden; transition: max-height 0.3s ease;">
+                    <div style="padding: 25px; background: var(--bg-section); border-top: 1px solid var(--bg-body);">
+                        <p style="color: var(--text-main); line-height: 1.9; margin: 0; font-size: 1.05rem;">
+                            Yes. You can register or inquire directly via WhatsApp on <strong>01023231780</strong>.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         STILL HAVE QUESTIONS CTA
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section>
+        <div style="background: var(--gradient-primary); padding: 80px 8%; border-radius: 30px; text-align: center; color: white; box-shadow: var(--shadow-lg);">
+            <i class="fas fa-question-circle" style="font-size: 5rem; margin-bottom: 25px; opacity: 0.9;"></i>
+            <h2 style="font-family: 'Amiri', serif; font-size: 3rem; margin-bottom: 20px;">Didn’t find your answer?</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.9;">
+                Our team is ready to answer all your inquiries. Feel free to contact us.
+            </p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="contact-en.html" class="btn-primary" style="background: white; color: var(--primary);">
+                    <i class="fas fa-envelope"></i> Send Your Question
+                </a>
+                <a href="tel:+201023231780" class="btn-secondary">
+                    <i class="fas fa-phone"></i> Call Us
+                </a>
+                <a href="https://wa.me/201023231780" target="_blank" class="btn-secondary">
+                    <i class="fab fa-whatsapp"></i> WhatsApp
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════════════════════════════ -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About the Academy</h3>
+                <p>Dar Al-Hedaya Academy for Qur’an education and Tajweed, scientific courses, and Hajj & Umrah services for pilgrims.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1ByHibZ3Ei/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1BeixxAM49/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/201023231780" target="_blank" class="social-icon" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index-en.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="services-en.html"><i class="fas fa-hands-helping"></i> Services</a></li>
+                    <li><a href="packages-en.html"><i class="fas fa-tags"></i> Packages</a></li>
+                    <li><a href="about-en.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="team-en.html"><i class="fas fa-users"></i> Our Team</a></li>
+                    <li><a href="contact-en.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="services-en.html#quran"><i class="fas fa-book-quran"></i> Qur’an Memorization</a></li>
+                    <li><a href="services-en.html#courses"><i class="fas fa-layer-group"></i> Scientific Courses</a></li>
+                    <li><a href="services-en.html#hajj"><i class="fas fa-kaaba"></i> Hajj & Umrah</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul class="footer-links">
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201023231780">01023231780</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201118330582">01118330582</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:anawbs028@gmail.com">anawbs028@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>All rights reserved &copy; 2026 Dar Al-Hedaya Academy | Designed & Developed by 
+                <a href="https://aaahub.online" target="_blank">AAA Hub</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- FAQ Script -->
+    <script>
+        // Toggle FAQ Answer
+        function toggleFAQ(element) {
+            const answer = element.nextElementSibling;
+            const icon = element.querySelector('.fa-chevron-down');
+            const allAnswers = document.querySelectorAll('.faq-answer');
+            const allIcons = document.querySelectorAll('.fa-chevron-down');
+
+            // Close all other answers
+            allAnswers.forEach(ans => {
+                if (ans !== answer) {
+                    ans.style.maxHeight = '0';
+                }
+            });
+
+            // Reset all icons
+            allIcons.forEach(ic => {
+                if (ic !== icon) {
+                    ic.style.transform = 'rotate(0deg)';
+                }
+            });
+
+            // Toggle current answer
+            if (answer.style.maxHeight && answer.style.maxHeight !== '0px') {
+                answer.style.maxHeight = '0';
+                icon.style.transform = 'rotate(0deg)';
+            } else {
+                answer.style.maxHeight = answer.scrollHeight + 'px';
+                icon.style.transform = 'rotate(180deg)';
+            }
+        }
+
+        // Filter FAQ by Category (fixed event handling)
+        function filterFAQ(category, event) {
+            const items = document.querySelectorAll('.faq-item');
+            const buttons = document.querySelectorAll('.category-btn');
+
+            // Update button styles
+            buttons.forEach(btn => {
+                btn.style.background = 'transparent';
+                btn.style.color = 'var(--text-main)';
+            });
+
+            if (event && event.currentTarget) {
+                event.currentTarget.style.background = 'var(--secondary)';
+                event.currentTarget.style.color = 'white';
+            }
+
+            // Filter items
+            items.forEach(item => {
+                if (category === 'all' || item.dataset.category === category) {
+                    item.style.display = 'block';
+                    item.style.animation = 'fadeIn 0.5s ease';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        }
+
+        // Search FAQ
+        document.getElementById('faqSearch').addEventListener('input', function(e) {
+            const searchTerm = e.target.value.toLowerCase();
+            const items = document.querySelectorAll('.faq-item');
+
+            items.forEach(item => {
+                const question = item.querySelector('.faq-question h3').textContent.toLowerCase();
+                const answerEl = item.querySelector('.faq-answer p');
+                const answer = answerEl ? answerEl.textContent.toLowerCase() : "";
+
+                if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                    item.style.display = 'block';
+                } else {
+                    item.style.display = 'none';
+                }
+            });
+        });
+
+        // Question hover effect
+        const questions = document.querySelectorAll('.faq-question');
+        questions.forEach(q => {
+            q.addEventListener('mouseenter', function() {
+                this.style.background = 'var(--bg-section)';
+            });
+            q.addEventListener('mouseleave', function() {
+                this.style.background = 'var(--bg-card)';
+            });
+        });
+
+        // Category button hover
+        const catButtons = document.querySelectorAll('.category-btn');
+        catButtons.forEach(btn => {
+            btn.addEventListener('mouseenter', function() {
+                if (this.style.background !== 'var(--secondary)') {
+                    this.style.background = 'var(--bg-section)';
+                }
+            });
+            btn.addEventListener('mouseleave', function() {
+                if (this.style.background !== 'var(--secondary)') {
+                    this.style.background = 'transparent';
+                }
+            });
+        });
+
+        // Search input focus effect
+        const searchInput = document.getElementById('faqSearch');
+        searchInput.addEventListener('focus', function() {
+            this.style.borderColor = 'var(--secondary)';
+            this.style.boxShadow = '0 0 0 3px rgba(212, 175, 55, 0.1)';
+        });
+        searchInput.addEventListener('blur', function() {
+            this.style.borderColor = 'var(--bg-section)';
+            this.style.boxShadow = 'none';
+        });
+    </script>
+
+</body>
+</html>

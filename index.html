@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="أكاديمية دار الهداية لتحفيظ وتعليم القرآن الكريم والتجويد (للكبار والصغار +5 سنوات) والدورات العلمية، وخدمات الحج والعمرة لضيوف الرحمن تحت إشراف محفظين ومقرئين مجازين.">
+    <meta name="keywords" content="تحفيظ قرآن، تعليم قرآن، تجويد، إجازة حفص، قراءات، نور البيان، متن الجزرية، تحفة الأطفال، تأهيل المعلمات، حج، عمرة، أكاديمية دار الهداية">
+    <meta name="author" content="AAA Hub">
+    <meta property="og:title" content="أكاديمية دار الهداية - تعليم القرآن الكريم وخدمة ضيوف الرحمن">
+    <meta property="og:description" content="برامج تحفيظ وتعليم القرآن والتجويد للكبار والصغار (+5 سنوات) ودورات علمية، وخدمات الحج والعمرة بضيافة راقية.">
+    <meta property="og:type" content="website">
+    <title>أكاديمية دار الهداية | تعليم القرآن الكريم وخدمة ضيوف الرحمن</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         LOADING SCREEN
+         ═══════════════════════════════════════════════════════════════════ -->
+    <div class="loading-screen">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">جاري التحميل...</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         NAVIGATION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <nav id="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="شعار أكاديمية دار الهداية">
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html" class="active">الرئيسية</a>
+            <a href="services.html">الخدمات</a>
+            <a href="packages.html">الباقات</a>
+            <a href="about.html">من نحن</a>
+            <a href="team.html">فريق العمل</a>
+            <a href="gallery.html">المعرض</a>
+            <a href="faq.html">الأسئلة الشائعة</a>
+            <a href="contact.html">اتصل بنا</a>
+        </div>
+
+        <div class="nav-controls">
+            <button class="icon-btn" id="theme-toggle" title="تبديل الوضع">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="icon-btn" onclick="switchLanguage('en')" title="English">
+                <i class="fas fa-language"></i>
+            </button>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         HERO SECTION - VIDEO BACKGROUND
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="hero-video-container">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-video.mp4" type="video/mp4">
+            المتصفح لا يدعم الفيديو
+        </video>
+        
+        <div class="hero-overlay">
+            <h1>أكاديمية دار الهداية</h1>
+            <p>نورٌ يُضيء الدرب... لتحفيظ وتعليم القرآن الكريم والتجويد وخدمة ضيوف الرحمن</p>
+            <div class="hero-buttons">
+                <a href="#services" class="btn-primary">
+                    <i class="fas fa-book-quran"></i> اكتشف خدماتنا
+                </a>
+                <a href="contact.html" class="btn-secondary">
+                    <i class="fas fa-phone"></i> تواصل معنا
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         ABOUT SECTION - WHO WE ARE
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="section-alt">
+        <div class="section-title">
+            <h2>من نحن</h2>
+            <p>رسالتنا: تعليمٌ متقن للقرآن… وخدمة راقية لضيوف الرحمن</p>
+        </div>
+
+        <div class="about-content" style="display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center;">
+            <div class="about-text">
+                <h3 style="font-size: 2rem; margin-bottom: 20px; color: var(--secondary);">
+                    <i class="fas fa-mosque"></i> رؤيتنا
+                </h3>
+                <p style="font-size: 1.1rem; line-height: 2; color: var(--text-main); margin-bottom: 25px;">
+                    نسعى لأن نكون منارة في تعليم القرآن الكريم والتجويد بمسارات واضحة للكبار والصغار (فوق 5 سنوات)،
+                    مع دورات علمية متدرجة، إلى جانب خدمة ضيوف الرحمن بالحج والعمرة بأفضل تنظيم ورعاية.
+                </p>
+                
+                <h3 style="font-size: 2rem; margin-bottom: 20px; color: var(--secondary);">
+                    <i class="fas fa-bullseye"></i> رسالتنا
+                </h3>
+                <p style="font-size: 1.1rem; line-height: 2; color: var(--text-main); margin-bottom: 25px;">
+                    تقديم تعليم قرآني يجمع بين الإتقان وحسن المتابعة (حفظ – مراجعة وتثبيت – إجازة حفص – قراءات)،
+                    وتنظيم خدمات الحج والعمرة بضيافة راقية وتيسير كامل.
+                </p>
+
+                <a href="about.html" class="btn-outline">
+                    <i class="fas fa-info-circle"></i> اعرف المزيد
+                </a>
+            </div>
+
+            <div class="about-features">
+                <div class="feature-box" style="background: var(--bg-card); padding: 30px; border-radius: 20px; margin-bottom: 25px; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 70px; height: 70px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 2rem; color: white; flex-shrink: 0;">
+                            <i class="fas fa-book-open"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.3rem; margin-bottom: 8px; color: var(--text-main);">إشراف علمي وإجازات</h4>
+                            <p style="color: var(--text-muted);">مسارات: حفظ – مراجعة – إجازة حفص – قراءات</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature-box" style="background: var(--bg-card); padding: 30px; border-radius: 20px; margin-bottom: 25px; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 70px; height: 70px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 2rem; color: white; flex-shrink: 0;">
+                            <i class="fas fa-child"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.3rem; margin-bottom: 8px; color: var(--text-main);">تحفيظ الصغار (+5)</h4>
+                            <p style="color: var(--text-muted);">تحفيظ + دورات تربوية داعمة للسلوك والتحفيز</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="feature-box" style="background: var(--bg-card); padding: 30px; border-radius: 20px; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                    <div style="display: flex; align-items: center; gap: 20px;">
+                        <div style="width: 70px; height: 70px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; font-size: 2rem; color: white; flex-shrink: 0;">
+                            <i class="fas fa-kaaba"></i>
+                        </div>
+                        <div>
+                            <h4 style="font-size: 1.3rem; margin-bottom: 8px; color: var(--text-main);">الحج والعمرة</h4>
+                            <p style="color: var(--text-muted);">خدمات متكاملة لضيوف الرحمن وتنظيم احترافي</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         STATISTICS SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="stats-section">
+        <div class="stats-grid">
+            <div class="stat-item">
+                <i class="fas fa-user-graduate"></i>
+                <div class="stat-number" data-target="500">0+</div>
+                <div class="stat-label">طالب وطالبة</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-users"></i>
+                <div class="stat-number" data-target="1200">0+</div>
+                <div class="stat-label">حاج ومعتمر</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <div class="stat-number" data-target="25">0+</div>
+                <div class="stat-label">محفظ/معلم</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-calendar-alt"></i>
+                <div class="stat-number" data-target="10">0+</div>
+                <div class="stat-label">سنوات خبرة</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         SERVICES SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section id="services">
+        <div class="section-title">
+            <h2>خدماتنا</h2>
+            <p>خدمتان أساسيتان… بتفاصيل واضحة ومسارات دقيقة</p>
+        </div>
+
+        <div class="services-grid">
+            <!-- Service 1: Quran -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-book-quran"></i>
+                </div>
+                <h3>خدمات القرآن الكريم</h3>
+                <p>تحفيظ وتعليم وتجويد للكبار (ذكور/إناث) والصغار (+5 سنوات) مع دورات علمية متاحة للجميع.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('خدمات القرآن الكريم')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-quran')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 2: Hajj & Umrah -->
+            <div class="service-card">
+                <div class="service-icon">
+                    <i class="fas fa-kaaba"></i>
+                </div>
+                <h3>خدمات الحج والعمرة</h3>
+                <p>خدمات متكاملة لضيوف الرحمن وتنظيم شامل يراعي الراحة والمتابعة طوال الرحلة.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('خدمات الحج والعمرة')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-hajj')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <div style="text-align: center; margin-top: 50px;">
+            <a href="services.html" class="btn-primary">
+                <i class="fas fa-list"></i> عرض تفاصيل الخدمات
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         WHY CHOOSE US
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="section-alt">
+        <div class="section-title">
+            <h2>لماذا أكاديمية دار الهداية؟</h2>
+            <p>مميزات تجعلنا خياراً مناسباً لتعليم القرآن وخدمة الحجاج والمعتمرين</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 35px;">
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">مسارات واضحة</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">حفظ – مراجعة وتثبيت – إجازة حفص – قراءات (حسب المستوى)</p>
+            </div>
+
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-clock"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">مرونة في المواعيد</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">اختيار أوقات مناسبة حسب المتاح (مباشر/أونلاين حسب الخدمة)</p>
+            </div>
+
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">دورات علمية</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">نور البيان – التجويد المصور – تأهيل المعلمات – متن الجزرية – تحفة الأطفال</p>
+            </div>
+
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-headset"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">متابعة مستمرة</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">متابعة للحفظ والمراجعة وتقييم مستوى الطالب بشكل منتظم</p>
+            </div>
+
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-child"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">اهتمام بالصغار</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">منهج يناسب الأطفال (+5 سنوات) مع دورات تربوية داعمة</p>
+            </div>
+
+            <div class="feature-card" style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3 style="font-size: 1.5rem; margin-bottom: 15px; color: var(--text-main);">خدمة ضيوف الرحمن</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">تنظيم الحج والعمرة بخدمة متكاملة واهتمام بالتفاصيل</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         CTA SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section style="background: var(--gradient-primary); padding: 80px 8%; text-align: center; color: white;">
+        <h2 style="font-family: 'Amiri', serif; font-size: 3rem; margin-bottom: 20px;">ابدأ رحلتك اليوم</h2>
+        <p style="font-size: 1.3rem; margin-bottom: 40px; max-width: 700px; margin-left: auto; margin-right: auto;">
+            اختر الخدمة المناسبة لك… وتواصل معنا لنُجهّز لك المسار أو برنامج الرحلة
+        </p>
+        <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+            <a href="contact.html" class="btn-primary">
+                <i class="fas fa-pen"></i> سجّل الآن
+            </a>
+            <a href="services.html" class="btn-secondary">
+                <i class="fas fa-list"></i> تفاصيل الخدمات
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         MODALS - SERVICE DETAILS
+         ═══════════════════════════════════════════════════════════════════ -->
+    
+    <!-- Modal: Quran (Updated to your real tracks) -->
+    <div class="modal" id="modal-quran">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-book-quran"></i> خدمات القرآن الكريم</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>نقدم مسارات قرآنية واضحة تناسب جميع الفئات:</p>
+
+                <ul>
+                    <li><strong>تحفيظ الكبار</strong> (ذكور / إناث):</li>
+                    <li>حفظ القرآن الكريم</li>
+                    <li>مراجعة وتثبيت للحفظ</li>
+                    <li>إجازة برواية حفص عن عاصم (للمؤهلين)</li>
+                    <li>القراءات (للمتقدمين)</li>
+                    <li style="margin-top:10px;"><strong>تحفيظ الصغار</strong> (فوق 5 سنوات):</li>
+                    <li>تحفيظ بأسلوب مناسب للعمر</li>
+                    <li>دورات تربوية داعمة للسلوك والتحفيز</li>
+                    <li style="margin-top:10px;"><strong>الدورات العلمية (متاحة للجميع):</strong></li>
+                    <li>دورة نور البيان</li>
+                    <li>دورة التجويد المصور</li>
+                    <li>دورة تأهيل المعلمات</li>
+                    <li>متن الجزرية</li>
+                    <li>متن تحفة الأطفال</li>
+                </ul>
+
+                <p style="margin-top:14px; color: var(--text-muted); line-height:1.9;">
+                    عند طلب الخدمة يمكنك كتابة <strong>مقدار الحفظ السابق</strong> (عدد الأجزاء) إن وُجد، لتحديد المستوى بدقة.
+                </p>
+
+                <button class="btn-primary" onclick="requestService('خدمات القرآن الكريم')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> اطلب الخدمة الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal: Hajj & Umrah (Kept shape, updated content) -->
+    <div class="modal" id="modal-hajj">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-kaaba"></i> خدمات الحج والعمرة</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>خدمات متكاملة لضيوف الرحمن وتنظيم شامل للرحلة:</p>
+                <ul>
+                    <li>تجهيز وترتيب إجراءات السفر (حسب المتاح والباقات)</li>
+                    <li>إرشادات قبل السفر وتجهيزات الرحلة</li>
+                    <li>متابعة ودعم أثناء الرحلة</li>
+                    <li>تنظيم البرامج والخدمات اللازمة لضمان الراحة</li>
+                    <li>خدمة تواصل سريعة عبر الهاتف والواتساب</li>
+                </ul>
+                <button class="btn-primary" onclick="requestService('خدمات الحج والعمرة')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> اطلب الخدمة الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════════════════════════════ -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>عن الأكاديمية</h3>
+                <p>
+                    أكاديمية دار الهداية لتعليم القرآن الكريم والتجويد بمسارات للكبار والصغار (+5 سنوات) ودورات علمية،
+                    إلى جانب خدمات الحج والعمرة لضيوف الرحمن.
+                </p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1ByHibZ3Ei/" target="_blank" class="social-icon" title="فيسبوك">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1BeixxAM49/" target="_blank" class="social-icon" title="فيسبوك">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/201023231780" target="_blank" class="social-icon" title="واتساب">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="services.html"><i class="fas fa-hands-helping"></i> الخدمات</a></li>
+                    <li><a href="packages.html"><i class="fas fa-tags"></i> الباقات</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                    <li><a href="team.html"><i class="fas fa-users"></i> فريق العمل</a></li>
+                    <li><a href="faq.html"><i class="fas fa-circle-question"></i> الأسئلة الشائعة</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>خدماتنا</h3>
+                <ul class="footer-links">
+                    <li><a href="services.html#quran"><i class="fas fa-book-quran"></i> خدمات القرآن الكريم</a></li>
+                    <li><a href="services.html#hajj"><i class="fas fa-kaaba"></i> الحج والعمرة</a></li>
+                    <li><a href="services.html#courses"><i class="fas fa-layer-group"></i> الدورات العلمية</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <ul class="footer-links">
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201023231780">01023231780</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201118330582">01118330582</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:anawbs028@gmail.com">anawbs028@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>جميع الحقوق محفوظة &copy; 2026 أكاديمية دار الهداية | تصميم وتطوير 
+                <a href="https://aaahub.online" target="_blank">AAA Hub</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

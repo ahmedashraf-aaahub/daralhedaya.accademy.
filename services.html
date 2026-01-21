@@ -1,0 +1,869 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="تعرف على خدمات أكاديمية دار الهداية في تحفيظ القرآن الكريم والتجويد والإجازات، وخدمات الحج والعمرة، والدورات العلمية المتخصصة">
+    <meta name="keywords" content="تحفيظ قرآن، تجويد، إجازة حفص، قراءات، نور البيان، التجويد المصور، تأهيل معلمات، متن الجزرية، تحفة الأطفال، حج، عمرة">
+    <meta name="author" content="AAA Hub">
+    <title>خدماتنا | أكاديمية دار الهداية</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         LOADING SCREEN
+         ═══════════════════════════════════════════════════════════════════ -->
+    <div class="loading-screen">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">جاري التحميل...</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         NAVIGATION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <nav id="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="شعار أكاديمية دار الهداية">
+        </div>
+
+        <div class="nav-links">
+            <a href="index.html">الرئيسية</a>
+            <a href="services.html" class="active">الخدمات</a>
+            <a href="packages.html">الباقات</a>
+            <a href="about.html">من نحن</a>
+            <a href="team.html">فريق العمل</a>
+            <a href="gallery.html">المعرض</a>
+            <a href="faq.html">الأسئلة الشائعة</a>
+            <a href="contact.html">اتصل بنا</a>
+        </div>
+
+        <div class="nav-controls">
+            <button class="icon-btn" id="theme-toggle" title="تبديل الوضع">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="icon-btn" onclick="switchLanguage('en')" title="English">
+                <i class="fas fa-language"></i>
+            </button>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         HERO SECTION - VIDEO BACKGROUND
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="hero-video-container">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-video.mp4" type="video/mp4">
+            المتصفح لا يدعم الفيديو
+        </video>
+        
+        <div class="hero-overlay">
+            <h1>خدماتنا المتميزة</h1>
+            <p>تحفيظ القرآن الكريم والتجويد والإجازات، وخدمات الحج والعمرة تحت إشراف نخبة مجازة</p>
+            <div class="hero-buttons">
+                <a href="#services-list" class="btn-primary">
+                    <i class="fas fa-arrow-down"></i> استكشف الخدمات
+                </a>
+                <a href="contact.html" class="btn-secondary">
+                    <i class="fas fa-phone"></i> احجز الآن
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         SERVICES INTRODUCTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="section-alt">
+        <div class="section-title">
+            <h2>ما نقدمه لكم</h2>
+            <p>مسارات واضحة وخطط متابعة مرنة تناسب كل الأعمار</p>
+        </div>
+
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <p style="font-size: 1.2rem; line-height: 2; color: var(--text-main); margin-bottom: 30px;">
+                في أكاديمية دار الهداية، نقدم برامج متخصصة في تحفيظ القرآن الكريم للصغار (من فوق 5 سنوات) والكبار (ذكور وإناث)،
+                مع مسارات للحفظ والمراجعة والتثبيت، وبرامج للإجازات والقراءات، بالإضافة إلى دورات علمية منهجية (مثل نور البيان، التجويد المصور، تأهيل المعلمات، متن الجزرية، وتحفة الأطفال).
+            </p>
+            <p style="font-size: 1.1rem; line-height: 1.9; color: var(--text-muted);">
+                كما نوفر خدمات الحج والعمرة لضيوف الرحمن بترتيبات متكاملة، مع دعم وإرشاد ومتابعة دقيقة لضمان أفضل تجربة.
+            </p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         MAIN SERVICES SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section id="services-list">
+        <div class="section-title">
+            <h2>خدماتنا الرئيسية</h2>
+            <p>اختر المسار المناسب لك ولعائلتك</p>
+        </div>
+
+        <div class="services-grid">
+            
+            <!-- Service 1: Quran Memorization for Children -->
+            <div class="service-card" id="quran-children">
+                <div class="service-icon">
+                    <i class="fas fa-child"></i>
+                </div>
+                <h3>تحفيظ القرآن للصغار (+5 سنوات)</h3>
+                <p>برنامج تربوي وتعليمي للصغار يبدأ من فوق 5 سنوات، يجمع بين الحفظ والتلاوة الصحيحة والمتابعة.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('تحفيظ القرآن للصغار (+5 سنوات)')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-quran-children')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 2: Quran Memorization for Youth -->
+            <div class="service-card" id="quran-youth">
+                <div class="service-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <h3>تحفيظ الكبار (ذكور)</h3>
+                <p>مسارات للذكور تشمل: حفظ، مراجعة وتثبيت، إجازة حفص، والقراءات للمتقدمين وفق مستوى الطالب.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('تحفيظ الكبار (ذكور)')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-quran-youth')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 3: Quran Memorization for Adults -->
+            <div class="service-card" id="quran-adults">
+                <div class="service-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>تحفيظ الكبار (إناث)</h3>
+                <p>مسارات للإناث تشمل: حفظ، مراجعة وتثبيت، إجازة حفص، والقراءات للمتقدمات مع متابعة فردية.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('تحفيظ الكبار (إناث)')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-quran-adults')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 4: Tajweed Studies -->
+            <div class="service-card" id="tajweed">
+                <div class="service-icon">
+                    <i class="fas fa-spell-check"></i>
+                </div>
+                <h3>دورة التجويد المصوّر</h3>
+                <p>دورة عملية مبسطة لتصحيح التلاوة وتطبيق أحكام التجويد خطوة بخطوة بأسلوب واضح وميسر.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('دورة التجويد المصوّر')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-tajweed')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 5: Ijazah Programs -->
+            <div class="service-card" id="ijazah">
+                <div class="service-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3>الإجازات القرآنية</h3>
+                <p>برنامج إجازة متصل السند (مثل حفص وشعبة)، مع تقييم مستوى الطالب وخطة متابعة دقيقة حتى الإتمام.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('الإجازات القرآنية')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-ijazah')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 6: Hajj VIP Package -->
+            <div class="service-card" id="hajj-vip">
+                <div class="service-icon">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <h3>باقة الحج VIP</h3>
+                <p>خدمة حج مميزة بأعلى مستويات الراحة، مع ترتيبات متكاملة وإرشاد ومتابعة طوال الرحلة.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('باقة الحج VIP')">
+                        <i class="fas fa-paper-plane"></i> احجز الآن
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-hajj-vip')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 7: Hajj Economic Package -->
+            <div class="service-card" id="hajj-economic">
+                <div class="service-icon">
+                    <i class="fas fa-kaaba"></i>
+                </div>
+                <h3>باقة الحج الاقتصادية</h3>
+                <p>خدمة حج مناسبة لعدة ميزانيات مع الحفاظ على جودة التنظيم والمتابعة والإرشاد.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('باقة الحج الاقتصادية')">
+                        <i class="fas fa-paper-plane"></i> احجز الآن
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-hajj-economic')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 8: Umrah Ramadan -->
+            <div class="service-card" id="umrah-ramadan">
+                <div class="service-icon">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <h3>عمرة رمضان</h3>
+                <p>باقة عمرة مخصصة لشهر رمضان مع برامج إيمانية وإرشاد ومتابعة، وخيارات إقامة متنوعة.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('عمرة رمضان')">
+                        <i class="fas fa-paper-plane"></i> احجز الآن
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-umrah-ramadan')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 9: Year-Round Umrah -->
+            <div class="service-card" id="umrah-year">
+                <div class="service-icon">
+                    <i class="fas fa-plane"></i>
+                </div>
+                <h3>عمرة على مدار العام</h3>
+                <p>مواعيد مرنة طوال العام وخيارات متعددة للإقامة والخدمات مع متابعة كاملة قبل وأثناء الرحلة.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('عمرة على مدار العام')">
+                        <i class="fas fa-paper-plane"></i> احجز الآن
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-umrah-year')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 10: Fiqh Studies -->
+            <div class="service-card" id="fiqh">
+                <div class="service-icon">
+                    <i class="fas fa-balance-scale"></i>
+                </div>
+                <h3>دورة نور البيان</h3>
+                <p>برنامج تأسيسي لإتقان القراءة والتهيئة لقراءة القرآن بشكل صحيح، مناسب للكبار والصغار.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('دورة نور البيان')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-fiqh')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 11: Aqeedah Studies -->
+            <div class="service-card" id="aqeedah">
+                <div class="service-icon">
+                    <i class="fas fa-star-and-crescent"></i>
+                </div>
+                <h3>دورة تأهيل المعلمات</h3>
+                <p>مسار منهجي لتأهيل المعلمات في القرآن والتجويد، مع أدوات تعليمية وتطبيقات عملية.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('دورة تأهيل المعلمات')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-aqeedah')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 12: Seerah Studies -->
+            <div class="service-card" id="seerah">
+                <div class="service-icon">
+                    <i class="fas fa-mosque"></i>
+                </div>
+                <h3>دورة متن الجزرية</h3>
+                <p>شرح وتطبيق متن الجزرية للدارسين، مع متابعة حفظ وفهم القواعد وربطها بالتلاوة العملية.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('دورة متن الجزرية')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-seerah')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 13: Online Quran -->
+            <div class="service-card" id="online-quran">
+                <div class="service-icon">
+                    <i class="fas fa-laptop"></i>
+                </div>
+                <h3>تحفيظ قرآن أونلاين (للأعاجم)</h3>
+                <p>برنامج مباشر أونلاين لتحفيظ القرآن للأعاجم مع متابعة فردية وتصحيح تلاوة وفق مستوى الطالب.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('تحفيظ قرآن أونلاين (للأعاجم)')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-online-quran')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 14: Online Islamic Studies -->
+            <div class="service-card" id="online-islamic">
+                <div class="service-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <h3>الدورات العلمية أونلاين</h3>
+                <p>دورات منهجية عن بُعد (نور البيان، التجويد المصور، متن الجزرية، تحفة الأطفال) بمواعيد مرنة.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('الدورات العلمية أونلاين')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-online-islamic')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 15: Quran Competitions -->
+            <div class="service-card" id="competitions">
+                <div class="service-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h3>دورة متن تحفة الأطفال</h3>
+                <p>شرح متن تحفة الأطفال وضبط مخارج الحروف وأحكام التجويد الأساسية مع تطبيقات عملية على التلاوة.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('دورة متن تحفة الأطفال')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-competitions')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 16: Educational Activities -->
+            <div class="service-card" id="activities">
+                <div class="service-icon">
+                    <i class="fas fa-hiking"></i>
+                </div>
+                <h3>مسار القراءات (للمتقدمين)</h3>
+                <p>مسار متقدم للدارسين المؤهلين لدراسة القراءات، مع تقييم مستوى القراءة وخطة متابعة تدريجية.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('مسار القراءات (للمتقدمين)')">
+                        <i class="fas fa-paper-plane"></i> اطلب الخدمة
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-activities')">
+                        <i class="fas fa-info-circle"></i> التفاصيل
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         CTA SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section style="background: var(--gradient-primary); padding: 80px 8%; text-align: center; color: white;">
+        <h2 style="font-family: 'Amiri', serif; font-size: 3rem; margin-bottom: 20px;">هل وجدت المسار المناسب؟</h2>
+        <p style="font-size: 1.3rem; margin-bottom: 40px;">تواصل معنا الآن واحجز مكانك أو استفسر عن أي خدمة</p>
+        <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+            <a href="contact.html" class="btn-primary">
+                <i class="fas fa-phone"></i> اتصل بنا الآن
+            </a>
+            <a href="packages.html" class="btn-secondary">
+                <i class="fas fa-tags"></i> تصفح الباقات
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         MODALS - ALL SERVICE DETAILS (16 MODALS)
+         ═══════════════════════════════════════════════════════════════════ -->
+
+    <!-- Modal 1: Quran Children -->
+    <div class="modal" id="modal-quran-children">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-child"></i> تحفيظ القرآن للصغار (+5 سنوات)</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>الفئة العمرية:</strong> من فوق 5 سنوات</p>
+                <p><strong>مميزات البرنامج:</strong></p>
+                <ul>
+                    <li>مسار حفظ يناسب مستوى الطفل وقدرته</li>
+                    <li>تصحيح تلاوة وتأسيس مخارج الحروف</li>
+                    <li>متابعة دورية وتقارير لأولياء الأمور</li>
+                    <li>تحفيز وتدرّج ثابت لتحقيق نتائج واضحة</li>
+                    <li>إدراج دورات تربوية مناسبة للصغار</li>
+                </ul>
+                <p><strong>المواعيد:</strong> مرنة (صباحية ومسائية)</p>
+                <button class="btn-primary" onclick="requestService('تحفيظ القرآن للصغار (+5 سنوات)')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> سجل الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Quran Youth -->
+    <div class="modal" id="modal-quran-youth">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-user-graduate"></i> تحفيظ الكبار (ذكور)</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>المسارات المتاحة:</strong></p>
+                <ul>
+                    <li>حفظ (حسب خطة أسبوعية مناسبة)</li>
+                    <li>مراجعة وتثبيت (خطة مراجعة منهجية)</li>
+                    <li>إجازة رواية حفص عن عاصم (للمؤهلين)</li>
+                    <li>مسار القراءات (للمتقدمين)</li>
+                </ul>
+                <p><strong>ملاحظة مهمة:</strong> ضمن طلب الخدمة يمكنك كتابة مقدار الحفظ السابق (كم جزء) لتحديد المسار الأنسب.</p>
+                <button class="btn-primary" onclick="requestService('تحفيظ الكبار (ذكور)')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> اطلب المسار
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Quran Adults -->
+    <div class="modal" id="modal-quran-adults">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-users"></i> تحفيظ الكبار (إناث)</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>المسارات المتاحة:</strong></p>
+                <ul>
+                    <li>حفظ (خطة مرنة تناسب الوقت)</li>
+                    <li>مراجعة وتثبيت (ترتيب مراجعة منظم)</li>
+                    <li>إجازة رواية حفص عن عاصم (للمؤهلات)</li>
+                    <li>مسار القراءات (للمتقدمات)</li>
+                </ul>
+                <p><strong>ملاحظة مهمة:</strong> يمكنك ذكر مقدار الحفظ السابق (كم جزء) لتحديد المستوى بدقة.</p>
+                <button class="btn-primary" onclick="requestService('تحفيظ الكبار (إناث)')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> اطلب المسار
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4: Tajweed -->
+    <div class="modal" id="modal-tajweed">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-spell-check"></i> دورة التجويد المصوّر</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>محتوى الدورة:</strong></p>
+                <ul>
+                    <li>تصحيح التلاوة عملياً عبر أمثلة وتطبيق</li>
+                    <li>أحكام النون الساكنة والتنوين</li>
+                    <li>أحكام الميم الساكنة</li>
+                    <li>المدود والوقف والابتداء</li>
+                    <li>تدريب على المخارج والصفات</li>
+                </ul>
+                <p><strong>مناسبة لـ:</strong> جميع المستويات (حسب التقييم)</p>
+                <button class="btn-primary" onclick="requestService('دورة التجويد المصوّر')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> سجل في الدورة
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5: Ijazah -->
+    <div class="modal" id="modal-ijazah">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-certificate"></i> الإجازات القرآنية</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>أنواع البرامج:</strong></p>
+                <ul>
+                    <li>إجازة برواية حفص عن عاصم</li>
+                    <li>إجازة برواية شعبة عن عاصم</li>
+                    <li>برامج متقدمة حسب تأهيل الطالب</li>
+                </ul>
+                <p><strong>آلية الالتحاق:</strong></p>
+                <ul>
+                    <li>تقييم مستوى القراءة والتجويد</li>
+                    <li>خطة متابعة ثابتة حتى الإتمام</li>
+                    <li>التزام بالمراجعة والتدريب العملي</li>
+                </ul>
+                <button class="btn-primary" onclick="requestService('الإجازات القرآنية')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> اطلب البرنامج
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6: Hajj VIP -->
+    <div class="modal" id="modal-hajj-vip">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-crown"></i> باقة الحج VIP</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>تشمل الباقة:</strong></p>
+                <ul>
+                    <li>تنظيم متكامل وإجراءات واضحة</li>
+                    <li>مرافقة إرشادية ومتابعة خلال الرحلة</li>
+                    <li>خيارات إقامة مميزة حسب الترتيب</li>
+                    <li>دعم واستجابة للاستفسارات</li>
+                </ul>
+                <p><strong>السعر:</strong> يرجى التواصل للاستفسار</p>
+                <button class="btn-primary" onclick="requestService('باقة الحج VIP')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 7: Hajj Economic -->
+    <div class="modal" id="modal-hajj-economic">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-kaaba"></i> باقة الحج الاقتصادية</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>تشمل الباقة:</strong></p>
+                <ul>
+                    <li>تنظيم متوازن يناسب ميزانيات مختلفة</li>
+                    <li>متابعة وإرشاد للمناسك</li>
+                    <li>خيارات إقامة ونقل حسب الترتيب</li>
+                    <li>دعم قبل وأثناء الرحلة</li>
+                </ul>
+                <p><strong>السعر:</strong> يرجى التواصل للاستفسار</p>
+                <button class="btn-primary" onclick="requestService('باقة الحج الاقتصادية')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 8: Umrah Ramadan -->
+    <div class="modal" id="modal-umrah-ramadan">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-moon"></i> عمرة رمضان</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>تشمل الباقة:</strong></p>
+                <ul>
+                    <li>خيارات إقامة مناسبة لقرب الحرم حسب الترتيب</li>
+                    <li>برامج إيمانية وإرشاد عام</li>
+                    <li>تنظيم ومتابعة قبل السفر وأثناء الرحلة</li>
+                    <li>دعم للاستفسارات طوال الوقت</li>
+                </ul>
+                <p><strong>المدة:</strong> حسب الباقة</p>
+                <button class="btn-primary" onclick="requestService('عمرة رمضان')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> احجز رحلتك
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 9: Umrah Year -->
+    <div class="modal" id="modal-umrah-year">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-plane"></i> عمرة على مدار العام</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>تشمل الباقة:</strong></p>
+                <ul>
+                    <li>مواعيد مرنة طوال العام</li>
+                    <li>خيارات إقامة متعددة حسب الطلب</li>
+                    <li>متابعة كاملة وإرشاد عام</li>
+                    <li>ترتيبات واضحة قبل السفر</li>
+                </ul>
+                <p><strong>المدة:</strong> حسب الباقة</p>
+                <button class="btn-primary" onclick="requestService('عمرة على مدار العام')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> احجز الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 10: Fiqh (Now Noor Al-Bayan) -->
+    <div class="modal" id="modal-fiqh">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-balance-scale"></i> دورة نور البيان</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>محتوى الدورة:</strong></p>
+                <ul>
+                    <li>أساسيات القراءة والتهجئة والتأسيس</li>
+                    <li>تهيئة لقراءة القرآن قراءة صحيحة</li>
+                    <li>تدرج مناسب للمبتدئين</li>
+                    <li>تطبيقات عملية ومتابعة</li>
+                </ul>
+                <p><strong>مناسبة لـ:</strong> جميع الأعمار حسب المستوى</p>
+                <button class="btn-primary" onclick="requestService('دورة نور البيان')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> سجل في الدورة
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 11: Aqeedah (Now Teacher Preparation) -->
+    <div class="modal" id="modal-aqeedah">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-star-and-crescent"></i> دورة تأهيل المعلمات</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>أهداف الدورة:</strong></p>
+                <ul>
+                    <li>منهجية تعليم القرآن والتجويد</li>
+                    <li>مهارات إدارة الحلقة والمتابعة</li>
+                    <li>تطبيقات عملية وتصحيح أداء</li>
+                    <li>محتوى مناسب للمعلمات</li>
+                </ul>
+                <p><strong>مناسبة لـ:</strong> الراغبات في التعليم أو تطوير الأداء</p>
+                <button class="btn-primary" onclick="requestService('دورة تأهيل المعلمات')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> سجل في الدورة
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 12: Seerah (Now Al-Jazariyyah) -->
+    <div class="modal" id="modal-seerah">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-mosque"></i> دورة متن الجزرية</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>محتوى الدورة:</strong></p>
+                <ul>
+                    <li>شرح متن الجزرية بأسلوب منهجي</li>
+                    <li>ربط قواعد التجويد بالتطبيق العملي</li>
+                    <li>تدريبات على المخارج والصفات</li>
+                    <li>متابعة للحفظ والفهم</li>
+                </ul>
+                <p><strong>مناسبة لـ:</strong> من لديهم أساسيات القراءة ويرغبون في التخصص</p>
+                <button class="btn-primary" onclick="requestService('دورة متن الجزرية')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> انضم للدورة
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 13: Online Quran (Foreigners) -->
+    <div class="modal" id="modal-online-quran">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-laptop"></i> تحفيظ قرآن أونلاين (للأعاجم)</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>مميزات الخدمة:</strong></p>
+                <ul>
+                    <li>جلسات مباشرة عبر الإنترنت</li>
+                    <li>تصحيح تلاوة ومتابعة فردية</li>
+                    <li>خطة حفظ مناسبة للمستوى</li>
+                    <li>مرونة في المواعيد</li>
+                    <li>تقييم أولي لتحديد البرنامج الأنسب</li>
+                </ul>
+                <p><strong>ملاحظة:</strong> اذكر مقدار الحفظ السابق (كم جزء) داخل طلب الخدمة.</p>
+                <button class="btn-primary" onclick="requestService('تحفيظ قرآن أونلاين (للأعاجم)')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> ابدأ الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 14: Online Courses -->
+    <div class="modal" id="modal-online-islamic">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-video"></i> الدورات العلمية أونلاين</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>الدورات المتاحة:</strong></p>
+                <ul>
+                    <li>نور البيان (أونلاين)</li>
+                    <li>التجويد المصور (أونلاين)</li>
+                    <li>تأهيل المعلمات (أونلاين)</li>
+                    <li>متن الجزرية (أونلاين)</li>
+                    <li>متن تحفة الأطفال (أونلاين)</li>
+                </ul>
+                <p><strong>نظام الدراسة:</strong></p>
+                <ul>
+                    <li>محاضرات مباشرة بمواعيد مرنة</li>
+                    <li>متابعة وتقييم حسب المسار</li>
+                    <li>تطبيقات عملية</li>
+                </ul>
+                <button class="btn-primary" onclick="requestService('الدورات العلمية أونلاين')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> سجل الآن
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 15: Competitions (Now Tuhfat Al-Atfal) -->
+    <div class="modal" id="modal-competitions">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-trophy"></i> دورة متن تحفة الأطفال</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>محتوى الدورة:</strong></p>
+                <ul>
+                    <li>شرح متن تحفة الأطفال</li>
+                    <li>أحكام التجويد الأساسية</li>
+                    <li>تطبيقات على التلاوة</li>
+                    <li>متابعة للحفظ والفهم</li>
+                </ul>
+                <p><strong>مناسبة لـ:</strong> المبتدئين والمتوسطين حسب المستوى</p>
+                <button class="btn-primary" onclick="requestService('دورة متن تحفة الأطفال')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> سجل في الدورة
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 16: Activities (Now Qiraat Track) -->
+    <div class="modal" id="modal-activities">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-hiking"></i> مسار القراءات (للمتقدمين)</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>عن المسار:</strong></p>
+                <ul>
+                    <li>برنامج متقدم للدارسين المؤهلين</li>
+                    <li>تقييم مستوى القراءة والتجويد قبل الالتحاق</li>
+                    <li>خطة متابعة تدريجية وفق المستوى</li>
+                    <li>تركيز على الضبط والتلقي</li>
+                </ul>
+                <p><strong>شرط أساسي:</strong> إتقان أساسيات التلاوة والتجويد</p>
+                <button class="btn-primary" onclick="requestService('مسار القراءات (للمتقدمين)')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> اطلب الالتحاق
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════════════════════════════ -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>عن الأكاديمية</h3>
+                <p>أكاديمية دار الهداية لتعليم القرآن الكريم والتجويد بمسارات للكبار والصغار (+5 سنوات) ودورات علمية، إلى جانب خدمات الحج والعمرة لضيوف الرحمن.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1ByHibZ3Ei/" target="_blank" class="social-icon" title="فيسبوك">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1BeixxAM49/" target="_blank" class="social-icon" title="فيسبوك">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/201023231780" target="_blank" class="social-icon" title="واتساب">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>روابط سريعة</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html"><i class="fas fa-home"></i> الرئيسية</a></li>
+                    <li><a href="services.html"><i class="fas fa-hands-helping"></i> الخدمات</a></li>
+                    <li><a href="packages.html"><i class="fas fa-tags"></i> الباقات</a></li>
+                    <li><a href="about.html"><i class="fas fa-info-circle"></i> من نحن</a></li>
+                    <li><a href="team.html"><i class="fas fa-users"></i> فريق العمل</a></li>
+                    <li><a href="contact.html"><i class="fas fa-envelope"></i> اتصل بنا</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>خدماتنا</h3>
+                <ul class="footer-links">
+                    <li><a href="#quran-children"><i class="fas fa-book-quran"></i> تحفيظ القرآن</a></li>
+                    <li><a href="#tajweed"><i class="fas fa-spell-check"></i> الدورات والتجويد</a></li>
+                    <li><a href="#ijazah"><i class="fas fa-certificate"></i> الإجازات</a></li>
+                    <li><a href="#hajj-vip"><i class="fas fa-kaaba"></i> الحج والعمرة</a></li>
+                    <li><a href="#online-quran"><i class="fas fa-laptop"></i> أونلاين</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>تواصل معنا</h3>
+                <ul class="footer-links">
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201023231780">01023231780</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201118330582">01118330582</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:anawbs028@gmail.com">anawbs028@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>جميع الحقوق محفوظة &copy; 2026 أكاديمية دار الهداية | تصميم وتطوير 
+                <a href="https://aaahub.online" target="_blank">AAA Hub</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

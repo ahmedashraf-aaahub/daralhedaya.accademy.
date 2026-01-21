@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore Dar Al-Hidaya Academy services in Quran memorization, Tajweed, Ijazah programs, Hajj & Umrah services, and specialized Islamic courses">
+    <meta name="keywords" content="Quran memorization, Tajweed, Hafs Ijazah, Qiraat, Noor Al-Bayan, Illustrated Tajweed, Teacher Preparation, Al-Jazariyyah, Tuhfat Al-Atfal, Hajj, Umrah">
+    <meta name="author" content="AAA Hub">
+    <title>Our Services | Dar Al-Hidaya Academy</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         LOADING SCREEN
+         ═══════════════════════════════════════════════════════════════════ -->
+    <div class="loading-screen">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">Loading...</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         NAVIGATION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <nav id="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Dar Al-Hidaya Academy Logo">
+        </div>
+
+        <div class="nav-links">
+            <a href="index-en.html">Home</a>
+            <a href="services-en.html" class="active">Services</a>
+            <a href="packages-en.html">Packages</a>
+            <a href="about-en.html">About Us</a>
+            <a href="team-en.html">Our Team</a>
+            <a href="gallery-en.html">Gallery</a>
+            <a href="faq-en.html">FAQ</a>
+            <a href="contact-en.html">Contact Us</a>
+        </div>
+
+        <div class="nav-controls">
+            <button class="icon-btn" id="theme-toggle" title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="icon-btn" onclick="switchLanguage('ar')" title="العربية">
+                <i class="fas fa-language"></i>
+            </button>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         HERO SECTION - VIDEO BACKGROUND
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="hero-video-container">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-video.mp4" type="video/mp4">
+            Your browser does not support video
+        </video>
+        
+        <div class="hero-overlay">
+            <h1>Our Premium Services</h1>
+            <p>Quran memorization, Tajweed, Ijazah & Qiraat programs, plus Hajj & Umrah services under qualified supervision</p>
+            <div class="hero-buttons">
+                <a href="#services-list" class="btn-primary">
+                    <i class="fas fa-arrow-down"></i> Explore Services
+                </a>
+                <a href="contact-en.html" class="btn-secondary">
+                    <i class="fas fa-phone"></i> Book Now
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         SERVICES INTRODUCTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="section-alt">
+        <div class="section-title">
+            <h2>What We Offer</h2>
+            <p>Clear learning paths with flexible follow-up plans for all ages</p>
+        </div>
+
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <p style="font-size: 1.2rem; line-height: 2; color: var(--text-main); margin-bottom: 30px;">
+                At Dar Al-Hidaya Academy, we offer specialized Quran memorization programs for children (ages 5+) and adults (men & women),
+                with tracks for memorization, revision and consolidation, as well as Ijazah and advanced Qiraat programs. We also provide structured Islamic courses
+                (such as Noor Al-Bayan, Illustrated Tajweed, Teacher Preparation, Al-Jazariyyah, and Tuhfat Al-Atfal).
+            </p>
+            <p style="font-size: 1.1rem; line-height: 1.9; color: var(--text-muted);">
+                We also provide Hajj and Umrah services for the Guests of Allah with complete arrangements, guidance, and careful follow-up to ensure the best experience.
+            </p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         MAIN SERVICES SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section id="services-list">
+        <div class="section-title">
+            <h2>Our Main Services</h2>
+            <p>Choose the path that suits you and your family</p>
+        </div>
+
+        <div class="services-grid">
+            
+            <!-- Service 1: Quran Memorization for Children -->
+            <div class="service-card" id="quran-children">
+                <div class="service-icon">
+                    <i class="fas fa-child"></i>
+                </div>
+                <h3>Quran Memorization for Children (Ages 5+)</h3>
+                <p>An educational and nurturing program for children aged 5+ combining memorization, correct recitation, and continuous follow-up.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Quran Memorization for Children (Ages 5+)')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-quran-children')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 2: Quran Memorization for Youth -->
+            <div class="service-card" id="quran-youth">
+                <div class="service-icon">
+                    <i class="fas fa-user-graduate"></i>
+                </div>
+                <h3>Adult Quran Memorization (Men)</h3>
+                <p>Tracks for men: Memorization, Revision & Consolidation, Hafs Ijazah, and advanced Qiraat based on the student’s level.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Adult Quran Memorization (Men)')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-quran-youth')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 3: Quran Memorization for Adults -->
+            <div class="service-card" id="quran-adults">
+                <div class="service-icon">
+                    <i class="fas fa-users"></i>
+                </div>
+                <h3>Adult Quran Memorization (Women)</h3>
+                <p>Tracks for women: Memorization, Revision & Consolidation, Hafs Ijazah, and advanced Qiraat with individual follow-up.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Adult Quran Memorization (Women)')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-quran-adults')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 4: Tajweed Studies -->
+            <div class="service-card" id="tajweed">
+                <div class="service-icon">
+                    <i class="fas fa-spell-check"></i>
+                </div>
+                <h3>Illustrated Tajweed Course</h3>
+                <p>A practical, simplified course to correct recitation and apply Tajweed rules step-by-step in a clear and accessible way.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Illustrated Tajweed Course')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-tajweed')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 5: Ijazah Programs -->
+            <div class="service-card" id="ijazah">
+                <div class="service-icon">
+                    <i class="fas fa-certificate"></i>
+                </div>
+                <h3>Quranic Ijazah Programs</h3>
+                <p>Connected-chain Ijazah programs (such as Hafs and Shu‘bah) with level assessment and a structured follow-up plan until completion.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Quranic Ijazah Programs')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-ijazah')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 6: Hajj VIP Package -->
+            <div class="service-card" id="hajj-vip">
+                <div class="service-icon">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <h3>Hajj VIP Package</h3>
+                <p>A premium Hajj service with complete arrangements and guidance, plus dedicated follow-up throughout the journey.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Hajj VIP Package')">
+                        <i class="fas fa-paper-plane"></i> Book Now
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-hajj-vip')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 7: Hajj Economic Package -->
+            <div class="service-card" id="hajj-economic">
+                <div class="service-icon">
+                    <i class="fas fa-kaaba"></i>
+                </div>
+                <h3>Economy Hajj Package</h3>
+                <p>An affordable Hajj option with solid organization, guidance, and follow-up—built to fit different budgets.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Economy Hajj Package')">
+                        <i class="fas fa-paper-plane"></i> Book Now
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-hajj-economic')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 8: Umrah Ramadan -->
+            <div class="service-card" id="umrah-ramadan">
+                <div class="service-icon">
+                    <i class="fas fa-moon"></i>
+                </div>
+                <h3>Ramadan Umrah</h3>
+                <p>A dedicated Umrah package for Ramadan with spiritual programs, guidance, and close follow-up, plus various accommodation options.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Ramadan Umrah')">
+                        <i class="fas fa-paper-plane"></i> Book Now
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-umrah-ramadan')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 9: Year-Round Umrah -->
+            <div class="service-card" id="umrah-year">
+                <div class="service-icon">
+                    <i class="fas fa-plane"></i>
+                </div>
+                <h3>Year-Round Umrah</h3>
+                <p>Flexible schedules all year with multiple accommodation and service options, and full follow-up before and during the trip.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Year-Round Umrah')">
+                        <i class="fas fa-paper-plane"></i> Book Now
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-umrah-year')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 10: Fiqh Studies -->
+            <div class="service-card" id="fiqh">
+                <div class="service-icon">
+                    <i class="fas fa-balance-scale"></i>
+                </div>
+                <h3>Noor Al-Bayan Course</h3>
+                <p>A foundational program to master reading and prepare for correct Quran recitation, suitable for children and adults.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Noor Al-Bayan Course')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-fiqh')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 11: Aqeedah Studies -->
+            <div class="service-card" id="aqeedah">
+                <div class="service-icon">
+                    <i class="fas fa-star-and-crescent"></i>
+                </div>
+                <h3>Teacher Preparation Course</h3>
+                <p>A structured track to prepare teachers in Quran and Tajweed, with practical tools and hands-on applications.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Teacher Preparation Course')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-aqeedah')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 12: Seerah Studies -->
+            <div class="service-card" id="seerah">
+                <div class="service-icon">
+                    <i class="fas fa-mosque"></i>
+                </div>
+                <h3>Al-Jazariyyah (Text) Course</h3>
+                <p>Study and apply Al-Jazariyyah with memorization support and practical recitation alignment to the rules.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Al-Jazariyyah (Text) Course')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-seerah')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 13: Online Quran -->
+            <div class="service-card" id="online-quran">
+                <div class="service-icon">
+                    <i class="fas fa-laptop"></i>
+                </div>
+                <h3>Online Quran Memorization (For Non-Arabic Speakers)</h3>
+                <p>Live online sessions for non-Arabic speakers with individual follow-up and recitation correction based on each student’s level.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Online Quran Memorization (For Non-Arabic Speakers)')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-online-quran')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 14: Online Islamic Studies -->
+            <div class="service-card" id="online-islamic">
+                <div class="service-icon">
+                    <i class="fas fa-video"></i>
+                </div>
+                <h3>Online Islamic Courses</h3>
+                <p>Structured remote courses (Noor Al-Bayan, Illustrated Tajweed, Al-Jazariyyah, Tuhfat Al-Atfal) with flexible schedules.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Online Islamic Courses')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-online-islamic')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 15: Quran Competitions -->
+            <div class="service-card" id="competitions">
+                <div class="service-icon">
+                    <i class="fas fa-trophy"></i>
+                </div>
+                <h3>Tuhfat Al-Atfal (Text) Course</h3>
+                <p>Study Tuhfat Al-Atfal and master core Tajweed principles with practical recitation exercises and guided follow-up.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Tuhfat Al-Atfal (Text) Course')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-competitions')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+            <!-- Service 16: Educational Activities -->
+            <div class="service-card" id="activities">
+                <div class="service-icon">
+                    <i class="fas fa-hiking"></i>
+                </div>
+                <h3>Qiraat Track (Advanced)</h3>
+                <p>An advanced track for qualified students to study Qiraat with level assessment and a progressive follow-up plan.</p>
+                <div class="service-buttons">
+                    <button class="btn-primary btn-small" onclick="requestService('Qiraat Track (Advanced)')">
+                        <i class="fas fa-paper-plane"></i> Request Service
+                    </button>
+                    <button class="btn-outline btn-small" onclick="openModal('modal-activities')">
+                        <i class="fas fa-info-circle"></i> Details
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         CTA SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section style="background: var(--gradient-primary); padding: 80px 8%; text-align: center; color: white;">
+        <h2 style="font-family: 'Amiri', serif; font-size: 3rem; margin-bottom: 20px;">Found the Right Path?</h2>
+        <p style="font-size: 1.3rem; margin-bottom: 40px;">Contact us now to reserve your spot or ask about any service</p>
+        <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+            <a href="contact-en.html" class="btn-primary">
+                <i class="fas fa-phone"></i> Contact Us Now
+            </a>
+            <a href="packages-en.html" class="btn-secondary">
+                <i class="fas fa-tags"></i> Browse Packages
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         MODALS - ALL SERVICE DETAILS (16 MODALS)
+         ═══════════════════════════════════════════════════════════════════ -->
+
+    <!-- Modal 1: Quran Children -->
+    <div class="modal" id="modal-quran-children">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-child"></i> Quran Memorization for Children (Ages 5+)</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Age Group:</strong> Ages 5+</p>
+                <p><strong>Program Highlights:</strong></p>
+                <ul>
+                    <li>A memorization track tailored to the child’s level and ability</li>
+                    <li>Correct recitation and foundational articulation (Makharij)</li>
+                    <li>Regular follow-up and reports for parents</li>
+                    <li>Motivation and steady progression for clear results</li>
+                    <li>Character-building and nurturing sessions suitable for children</li>
+                </ul>
+                <p><strong>Schedule:</strong> Flexible (morning and evening)</p>
+                <button class="btn-primary" onclick="requestService('Quran Memorization for Children (Ages 5+)')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Enroll Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 2: Quran Youth -->
+    <div class="modal" id="modal-quran-youth">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-user-graduate"></i> Adult Quran Memorization (Men)</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Available Tracks:</strong></p>
+                <ul>
+                    <li>Memorization (weekly plan aligned with your capacity)</li>
+                    <li>Revision & Consolidation (structured revision plan)</li>
+                    <li>Hafs ‘an ‘Asim Ijazah (for qualified students)</li>
+                    <li>Qiraat Track (for advanced learners)</li>
+                </ul>
+                <p><strong>Important Note:</strong> In your request, you can specify your previous memorization (how many Juz’) to determine the best track.</p>
+                <button class="btn-primary" onclick="requestService('Adult Quran Memorization (Men)')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Request Track
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 3: Quran Adults -->
+    <div class="modal" id="modal-quran-adults">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-users"></i> Adult Quran Memorization (Women)</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Available Tracks:</strong></p>
+                <ul>
+                    <li>Memorization (flexible plan that fits your schedule)</li>
+                    <li>Revision & Consolidation (organized review structure)</li>
+                    <li>Hafs ‘an ‘Asim Ijazah (for qualified students)</li>
+                    <li>Qiraat Track (for advanced learners)</li>
+                </ul>
+                <p><strong>Important Note:</strong> You can mention your previous memorization (how many Juz’) to determine the level accurately.</p>
+                <button class="btn-primary" onclick="requestService('Adult Quran Memorization (Women)')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Request Track
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 4: Tajweed -->
+    <div class="modal" id="modal-tajweed">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-spell-check"></i> Illustrated Tajweed Course</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Course Content:</strong></p>
+                <ul>
+                    <li>Practical recitation correction through examples and application</li>
+                    <li>Noon Sakinah & Tanween rules</li>
+                    <li>Meem Sakinah rules</li>
+                    <li>Madd (elongations), stopping and starting</li>
+                    <li>Makharij and characteristics training</li>
+                </ul>
+                <p><strong>Suitable For:</strong> All levels (based on assessment)</p>
+                <button class="btn-primary" onclick="requestService('Illustrated Tajweed Course')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Enroll Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 5: Ijazah -->
+    <div class="modal" id="modal-ijazah">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-certificate"></i> Quranic Ijazah Programs</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Program Types:</strong></p>
+                <ul>
+                    <li>Ijazah in Hafs ‘an ‘Asim</li>
+                    <li>Ijazah in Shu‘bah ‘an ‘Asim</li>
+                    <li>Advanced programs based on student qualification</li>
+                </ul>
+                <p><strong>Enrollment Process:</strong></p>
+                <ul>
+                    <li>Assessment of recitation and Tajweed level</li>
+                    <li>Consistent follow-up plan until completion</li>
+                    <li>Commitment to revision and practical training</li>
+                </ul>
+                <button class="btn-primary" onclick="requestService('Quranic Ijazah Programs')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Request Program
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 6: Hajj VIP -->
+    <div class="modal" id="modal-hajj-vip">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-crown"></i> Hajj VIP Package</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Package Includes:</strong></p>
+                <ul>
+                    <li>Complete organization with clear procedures</li>
+                    <li>Guidance and follow-up throughout the journey</li>
+                    <li>Premium accommodation options based on arrangement</li>
+                    <li>Support and responses to inquiries</li>
+                </ul>
+                <p><strong>Price:</strong> Please contact us for details</p>
+                <button class="btn-primary" onclick="requestService('Hajj VIP Package')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Book Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 7: Hajj Economic -->
+    <div class="modal" id="modal-hajj-economic">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-kaaba"></i> Economy Hajj Package</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Package Includes:</strong></p>
+                <ul>
+                    <li>Balanced organization suitable for different budgets</li>
+                    <li>Ritual guidance and follow-up</li>
+                    <li>Accommodation and transport options based on arrangement</li>
+                    <li>Support before and during the trip</li>
+                </ul>
+                <p><strong>Price:</strong> Please contact us for details</p>
+                <button class="btn-primary" onclick="requestService('Economy Hajj Package')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Book Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 8: Umrah Ramadan -->
+    <div class="modal" id="modal-umrah-ramadan">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-moon"></i> Ramadan Umrah</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Package Includes:</strong></p>
+                <ul>
+                    <li>Accommodation options near Al-Haram based on arrangement</li>
+                    <li>Spiritual programs and general guidance</li>
+                    <li>Organization and follow-up before travel and during the trip</li>
+                    <li>Support for inquiries at all times</li>
+                </ul>
+                <p><strong>Duration:</strong> Based on the package</p>
+                <button class="btn-primary" onclick="requestService('Ramadan Umrah')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Book Your Trip
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 9: Umrah Year -->
+    <div class="modal" id="modal-umrah-year">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-plane"></i> Year-Round Umrah</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Package Includes:</strong></p>
+                <ul>
+                    <li>Flexible schedules all year</li>
+                    <li>Multiple accommodation options upon request</li>
+                    <li>Full follow-up and general guidance</li>
+                    <li>Clear arrangements before travel</li>
+                </ul>
+                <p><strong>Duration:</strong> Based on the package</p>
+                <button class="btn-primary" onclick="requestService('Year-Round Umrah')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Book Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 10: Fiqh (Now Noor Al-Bayan) -->
+    <div class="modal" id="modal-fiqh">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-balance-scale"></i> Noor Al-Bayan Course</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Course Content:</strong></p>
+                <ul>
+                    <li>Reading fundamentals and phonics foundation</li>
+                    <li>Preparation for correct Quran recitation</li>
+                    <li>Beginner-friendly progression</li>
+                    <li>Practical exercises and follow-up</li>
+                </ul>
+                <p><strong>Suitable For:</strong> All ages based on level</p>
+                <button class="btn-primary" onclick="requestService('Noor Al-Bayan Course')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Enroll Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 11: Aqeedah (Now Teacher Preparation) -->
+    <div class="modal" id="modal-aqeedah">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-star-and-crescent"></i> Teacher Preparation Course</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Course Goals:</strong></p>
+                <ul>
+                    <li>Methodology for teaching Quran and Tajweed</li>
+                    <li>Circle management and follow-up skills</li>
+                    <li>Practical applications and performance correction</li>
+                    <li>Content suited for teachers</li>
+                </ul>
+                <p><strong>Suitable For:</strong> Those who want to teach or improve performance</p>
+                <button class="btn-primary" onclick="requestService('Teacher Preparation Course')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Enroll Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 12: Seerah (Now Al-Jazariyyah) -->
+    <div class="modal" id="modal-seerah">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-mosque"></i> Al-Jazariyyah (Text) Course</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Course Content:</strong></p>
+                <ul>
+                    <li>Structured explanation of Al-Jazariyyah</li>
+                    <li>Linking Tajweed rules to practical application</li>
+                    <li>Makharij and characteristics training</li>
+                    <li>Memorization and understanding follow-up</li>
+                </ul>
+                <p><strong>Suitable For:</strong> Those with basic reading skills who want to specialize</p>
+                <button class="btn-primary" onclick="requestService('Al-Jazariyyah (Text) Course')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Join the Course
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 13: Online Quran (Foreigners) -->
+    <div class="modal" id="modal-online-quran">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-laptop"></i> Online Quran Memorization (For Non-Arabic Speakers)</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Service Highlights:</strong></p>
+                <ul>
+                    <li>Live online sessions</li>
+                    <li>Individual follow-up and recitation correction</li>
+                    <li>Memorization plan tailored to the level</li>
+                    <li>Flexible scheduling</li>
+                    <li>Initial assessment to select the best program</li>
+                </ul>
+                <p><strong>Note:</strong> Please include your previous memorization (how many Juz’) in your request.</p>
+                <button class="btn-primary" onclick="requestService('Online Quran Memorization (For Non-Arabic Speakers)')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Start Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 14: Online Courses -->
+    <div class="modal" id="modal-online-islamic">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-video"></i> Online Islamic Courses</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Available Courses:</strong></p>
+                <ul>
+                    <li>Noor Al-Bayan (Online)</li>
+                    <li>Illustrated Tajweed (Online)</li>
+                    <li>Teacher Preparation (Online)</li>
+                    <li>Al-Jazariyyah (Online)</li>
+                    <li>Tuhfat Al-Atfal (Online)</li>
+                </ul>
+                <p><strong>Study System:</strong></p>
+                <ul>
+                    <li>Live sessions with flexible schedules</li>
+                    <li>Follow-up and assessment based on track</li>
+                    <li>Practical applications</li>
+                </ul>
+                <button class="btn-primary" onclick="requestService('Online Islamic Courses')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Enroll Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 15: Competitions (Now Tuhfat Al-Atfal) -->
+    <div class="modal" id="modal-competitions">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-trophy"></i> Tuhfat Al-Atfal (Text) Course</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>Course Content:</strong></p>
+                <ul>
+                    <li>Explanation of Tuhfat Al-Atfal</li>
+                    <li>Core Tajweed principles</li>
+                    <li>Practical recitation applications</li>
+                    <li>Memorization and understanding follow-up</li>
+                </ul>
+                <p><strong>Suitable For:</strong> Beginner and intermediate levels based on assessment</p>
+                <button class="btn-primary" onclick="requestService('Tuhfat Al-Atfal (Text) Course')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Enroll Now
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal 16: Activities (Now Qiraat Track) -->
+    <div class="modal" id="modal-activities">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-hiking"></i> Qiraat Track (Advanced)</h3>
+                <button class="close-modal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p><strong>About the Track:</strong></p>
+                <ul>
+                    <li>An advanced program for qualified learners</li>
+                    <li>Assessment of recitation and Tajweed before enrollment</li>
+                    <li>A progressive follow-up plan based on level</li>
+                    <li>Focus on precision and oral transmission (Talaqqi)</li>
+                </ul>
+                <p><strong>Requirement:</strong> Strong fundamentals in recitation and Tajweed</p>
+                <button class="btn-primary" onclick="requestService('Qiraat Track (Advanced)')" style="width: 100%; margin-top: 20px;">
+                    <i class="fas fa-paper-plane"></i> Request Enrollment
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════════════════════════════ -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About the Academy</h3>
+                <p>Dar Al-Hidaya Academy for teaching the Holy Quran and Tajweed through tracks for adults and children (ages 5+), as well as structured courses, alongside Hajj and Umrah services for the Guests of Allah.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1ByHibZ3Ei/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1BeixxAM49/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/201023231780" target="_blank" class="social-icon" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index-en.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="services-en.html"><i class="fas fa-hands-helping"></i> Services</a></li>
+                    <li><a href="packages-en.html"><i class="fas fa-tags"></i> Packages</a></li>
+                    <li><a href="about-en.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="team-en.html"><i class="fas fa-users"></i> Our Team</a></li>
+                    <li><a href="contact-en.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="#quran-children"><i class="fas fa-book-quran"></i> Quran Memorization</a></li>
+                    <li><a href="#tajweed"><i class="fas fa-spell-check"></i> Courses & Tajweed</a></li>
+                    <li><a href="#ijazah"><i class="fas fa-certificate"></i> Ijazah Programs</a></li>
+                    <li><a href="#hajj-vip"><i class="fas fa-kaaba"></i> Hajj & Umrah</a></li>
+                    <li><a href="#online-quran"><i class="fas fa-laptop"></i> Online</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201023231780">01023231780</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201118330582">01118330582</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:anawbs028@gmail.com">anawbs028@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>All rights reserved &copy; 2026 Dar Al-Hidaya Academy | Designed & Developed by
+                <a href="https://aaahub.online" target="_blank">AAA Hub</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

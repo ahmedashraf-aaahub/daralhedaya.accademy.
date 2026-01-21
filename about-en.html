@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Dar Al-Hedaya Academy: our vision, mission, values, educational approach in Qur’an memorization and Tajweed, and Hajj & Umrah services for the Guests of Allah.">
+    <meta name="keywords" content="Dar Al-Hedaya Academy, About Us, Quran memorization, Tajweed, Ijazah Hafs, Qiraat, Noor Al-Bayan, Illustrated Tajweed, Teacher Preparation, Al-Jazariyyah, Tuhfat Al-Atfal, Hajj, Umrah">
+    <meta name="author" content="AAA Hub">
+    <title>About Us | Dar Al-Hedaya Academy</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         LOADING SCREEN
+         ═══════════════════════════════════════════════════════════════════ -->
+    <div class="loading-screen">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">Loading...</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         NAVIGATION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <nav id="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Dar Al-Hedaya Academy Logo">
+        </div>
+
+        <div class="nav-links">
+            <a href="index-en.html">Home</a>
+            <a href="services-en.html">Services</a>
+            <a href="packages-en.html">Packages</a>
+            <a href="about-en.html" class="active">About Us</a>
+            <a href="team-en.html">Our Team</a>
+            <a href="gallery-en.html">Gallery</a>
+            <a href="faq-en.html">FAQ</a>
+            <a href="contact-en.html">Contact</a>
+        </div>
+
+        <div class="nav-controls">
+            <button class="icon-btn" id="theme-toggle" title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="icon-btn" onclick="switchLanguage('ar')" title="العربية">
+                <i class="fas fa-language"></i>
+            </button>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         HERO SECTION - VIDEO BACKGROUND
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="hero-video-container">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-video.mp4" type="video/mp4">
+            Your browser does not support the video
+        </video>
+        
+        <div class="hero-overlay">
+            <h1>About Us</h1>
+            <p>A beacon of knowledge and faith... serving the Book of Allah and supporting pilgrims</p>
+            <div class="hero-buttons">
+                <a href="#our-story" class="btn-primary">
+                    <i class="fas fa-book-open"></i> Our Story
+                </a>
+                <a href="contact-en.html" class="btn-secondary">
+                    <i class="fas fa-phone"></i> Join Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         OUR STORY
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section id="our-story" class="section-alt">
+        <div class="section-title">
+            <h2>Our Story</h2>
+            <p>A journey that began with sincere intention… and expanded through serving Qur’an and pilgrims</p>
+        </div>
+
+        <div style="max-width: 1000px; margin: 0 auto;">
+            <div style="background: var(--bg-card); padding: 50px; border-radius: 25px; box-shadow: var(--shadow-md); border-right: 5px solid var(--secondary);">
+                <p style="font-size: 1.2rem; line-height: 2.2; color: var(--text-main); margin-bottom: 25px;">
+                    <strong style="color: var(--secondary); font-size: 1.4rem;">Dar Al-Hedaya</strong>
+                    is an academy dedicated to connecting people with the Book of Allah through precise teaching and clear learning tracks,
+                    while providing premium Hajj and Umrah services for the Guests of Allah.
+                </p>
+                <p style="font-size: 1.15rem; line-height: 2; color: var(--text-main); margin-bottom: 25px;">
+                    We deliver memorization programs for adults (men/women) and children (above 5 years),
+                    with a follow-up system that supports memorization, revision, and reinforcement—progressing to Ijazah and Qira’at for advanced learners.
+                </p>
+                <p style="font-size: 1.15rem; line-height: 2; color: var(--text-main); margin-bottom: 25px;">
+                    We also provide <strong style="color: var(--secondary);">scientific courses</strong> available to everyone such as:
+                    Noor Al-Bayan, Illustrated Tajweed, Teacher Preparation, Al-Jazariyyah, and Tuhfat Al-Atfal.
+                </p>
+                <p style="font-size: 1.15rem; line-height: 2; color: var(--text-main);">
+                    Our vision is clear: to combine <strong style="color: var(--secondary);">authenticity and mastery</strong>
+                    with <strong style="color: var(--secondary);">easy access</strong>, strong organization, and premium service.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         VISION, MISSION, VALUES
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section>
+        <div class="section-title">
+            <h2>Vision, Mission & Values</h2>
+            <p>The principles that guide our service to Qur’an learners and pilgrims</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 40px;">
+            
+            <!-- Vision -->
+            <div style="background: var(--bg-card); padding: 45px; border-radius: 25px; box-shadow: var(--shadow-md); text-align: center; border-top: 5px solid var(--secondary);">
+                <div style="width: 100px; height: 100px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 30px; font-size: 3rem; color: white; box-shadow: var(--shadow-glow);">
+                    <i class="fas fa-eye"></i>
+                </div>
+                <h3 style="font-size: 2rem; margin-bottom: 20px; color: var(--secondary); font-family: 'Amiri', serif;">Our Vision</h3>
+                <p style="font-size: 1.1rem; line-height: 2; color: var(--text-main);">
+                    To be a trusted destination for Qur’an education and Tajweed through clear learning tracks for adults and children,
+                    alongside progressive scientific courses, and well-organized Hajj & Umrah services for the Guests of Allah.
+                </p>
+            </div>
+
+            <!-- Mission -->
+            <div style="background: var(--bg-card); padding: 45px; border-radius: 25px; box-shadow: var(--shadow-md); text-align: center; border-top: 5px solid var(--secondary);">
+                <div style="width: 100px; height: 100px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 30px; font-size: 3rem; color: white; box-shadow: var(--shadow-glow);">
+                    <i class="fas fa-bullseye"></i>
+                </div>
+                <h3 style="font-size: 2rem; margin-bottom: 20px; color: var(--secondary); font-family: 'Amiri', serif;">Our Mission</h3>
+                <p style="font-size: 1.1rem; line-height: 2; color: var(--text-main);">
+                    Delivering distinguished Qur’anic education that combines strong memorization and continuous follow-up,
+                    (Memorization – Revision & Reinforcement – Ijazah (Hafs) – Qira’at),
+                    while providing Hajj and Umrah services in a way that prioritizes comfort, organization, and care for pilgrims.
+                </p>
+            </div>
+
+            <!-- Values -->
+            <div style="background: var(--bg-card); padding: 45px; border-radius: 25px; box-shadow: var(--shadow-md); text-align: center; border-top: 5px solid var(--secondary);">
+                <div style="width: 100px; height: 100px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 30px; font-size: 3rem; color: white; box-shadow: var(--shadow-glow);">
+                    <i class="fas fa-gem"></i>
+                </div>
+                <h3 style="font-size: 2rem; margin-bottom: 20px; color: var(--secondary); font-family: 'Amiri', serif;">Our Values</h3>
+                <ul style="list-style: none; padding: 0; text-align: right;">
+                    <li style="font-size: 1.1rem; padding: 12px 0; display: flex; align-items: center; gap: 15px;">
+                        <i class="fas fa-check-circle" style="color: var(--secondary); font-size: 1.3rem;"></i>
+                        <span>Sincerity to Allah in every work</span>
+                    </li>
+                    <li style="font-size: 1.1rem; padding: 12px 0; display: flex; align-items: center; gap: 15px;">
+                        <i class="fas fa-check-circle" style="color: var(--secondary); font-size: 1.3rem;"></i>
+                        <span>Excellence and quality in teaching and service</span>
+                    </li>
+                    <li style="font-size: 1.1rem; padding: 12px 0; display: flex; align-items: center; gap: 15px;">
+                        <i class="fas fa-check-circle" style="color: var(--secondary); font-size: 1.3rem;"></i>
+                        <span>Trustworthiness and credibility</span>
+                    </li>
+                    <li style="font-size: 1.1rem; padding: 12px 0; display: flex; align-items: center; gap: 15px;">
+                        <i class="fas fa-check-circle" style="color: var(--secondary); font-size: 1.3rem;"></i>
+                        <span>Respect and appreciation</span>
+                    </li>
+                    <li style="font-size: 1.1rem; padding: 12px 0; display: flex; align-items: center; gap: 15px;">
+                        <i class="fas fa-check-circle" style="color: var(--secondary); font-size: 1.3rem;"></i>
+                        <span>Continuous development</span>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         ACHIEVEMENTS TIMELINE
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="section-alt">
+        <div class="section-title">
+            <h2>Milestones of Our Journey</h2>
+            <p>Continuous growth in education and service, by the grace of Allah</p>
+        </div>
+
+        <div style="max-width: 900px; margin: 0 auto; position: relative;">
+            <!-- Timeline Line -->
+            <div style="position: absolute; right: 50%; top: 0; bottom: 0; width: 3px; background: var(--secondary);"></div>
+
+            <!-- Timeline Item 1 -->
+            <div style="display: flex; align-items: center; margin-bottom: 60px; position: relative;">
+                <div style="flex: 1; text-align: left; padding-left: 50px;">
+                    <div style="background: var(--bg-card); padding: 30px; border-radius: 20px; box-shadow: var(--shadow-md);">
+                        <h3 style="color: var(--secondary); font-size: 1.8rem; margin-bottom: 15px;">Station 01</h3>
+                        <h4 style="font-size: 1.3rem; margin-bottom: 10px;">The Beginning</h4>
+                        <p style="color: var(--text-muted); line-height: 1.8;">Launching our mission to teach the Qur’an with steady steps and a clear methodology</p>
+                    </div>
+                </div>
+                <div style="width: 50px; height: 50px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; color: white; font-size: 1.5rem; position: absolute; right: 50%; transform: translateX(50%); z-index: 1; box-shadow: 0 0 0 5px var(--bg-body);">
+                    <i class="fas fa-flag"></i>
+                </div>
+            </div>
+
+            <!-- Timeline Item 2 -->
+            <div style="display: flex; align-items: center; margin-bottom: 60px; position: relative; flex-direction: row-reverse;">
+                <div style="flex: 1; text-align: right; padding-right: 50px;">
+                    <div style="background: var(--bg-card); padding: 30px; border-radius: 20px; box-shadow: var(--shadow-md);">
+                        <h3 style="color: var(--secondary); font-size: 1.8rem; margin-bottom: 15px;">Station 02</h3>
+                        <h4 style="font-size: 1.3rem; margin-bottom: 10px;">Memorization Tracks</h4>
+                        <p style="color: var(--text-muted); line-height: 1.8;">Developing tracks: Memorization – Revision & Reinforcement – Ijazah (Hafs) – Qira’at based on level</p>
+                    </div>
+                </div>
+                <div style="width: 50px; height: 50px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; color: white; font-size: 1.5rem; position: absolute; right: 50%; transform: translateX(50%); z-index: 1; box-shadow: 0 0 0 5px var(--bg-body);">
+                    <i class="fas fa-graduation-cap"></i>
+                </div>
+            </div>
+
+            <!-- Timeline Item 3 -->
+            <div style="display: flex; align-items: center; margin-bottom: 60px; position: relative;">
+                <div style="flex: 1; text-align: left; padding-left: 50px;">
+                    <div style="background: var(--bg-card); padding: 30px; border-radius: 20px; box-shadow: var(--shadow-md);">
+                        <h3 style="color: var(--secondary); font-size: 1.8rem; margin-bottom: 15px;">Station 03</h3>
+                        <h4 style="font-size: 1.3rem; margin-bottom: 10px;">Hajj & Umrah Services</h4>
+                        <p style="color: var(--text-muted); line-height: 1.8;">Expanding services to include organized care for Hajj and Umrah pilgrims</p>
+                    </div>
+                </div>
+                <div style="width: 50px; height: 50px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; color: white; font-size: 1.5rem; position: absolute; right: 50%; transform: translateX(50%); z-index: 1; box-shadow: 0 0 0 5px var(--bg-body);">
+                    <i class="fas fa-kaaba"></i>
+                </div>
+            </div>
+
+            <!-- Timeline Item 4 -->
+            <div style="display: flex; align-items: center; margin-bottom: 60px; position: relative; flex-direction: row-reverse;">
+                <div style="flex: 1; text-align: right; padding-right: 50px;">
+                    <div style="background: var(--bg-card); padding: 30px; border-radius: 20px; box-shadow: var(--shadow-md);">
+                        <h3 style="color: var(--secondary); font-size: 1.8rem; margin-bottom: 15px;">Station 04</h3>
+                        <h4 style="font-size: 1.3rem; margin-bottom: 10px;">Scientific Courses</h4>
+                        <p style="color: var(--text-muted); line-height: 1.8;">Offering courses: Noor Al-Bayan – Illustrated Tajweed – Teacher Preparation – Al-Jazariyyah – Tuhfat Al-Atfal</p>
+                    </div>
+                </div>
+                <div style="width: 50px; height: 50px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; color: white; font-size: 1.5rem; position: absolute; right: 50%; transform: translateX(50%); z-index: 1; box-shadow: 0 0 0 5px var(--bg-body);">
+                    <i class="fas fa-layer-group"></i>
+                </div>
+            </div>
+
+            <!-- Timeline Item 5 -->
+            <div style="display: flex; align-items: center; position: relative;">
+                <div style="flex: 1; text-align: left; padding-left: 50px;">
+                    <div style="background: var(--bg-card); padding: 30px; border-radius: 20px; box-shadow: var(--shadow-md);">
+                        <h3 style="color: var(--secondary); font-size: 1.8rem; margin-bottom: 15px;">Station 05</h3>
+                        <h4 style="font-size: 1.3rem; margin-bottom: 10px;">Continuous Improvement</h4>
+                        <p style="color: var(--text-muted); line-height: 1.8;">Enhancing the learner experience and continuously improving follow-up and assessment methods</p>
+                    </div>
+                </div>
+                <div style="width: 50px; height: 50px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; color: white; font-size: 1.5rem; position: absolute; right: 50%; transform: translateX(50%); z-index: 1; box-shadow: 0 0 0 5px var(--bg-body);">
+                    <i class="fas fa-star"></i>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         OUR APPROACH
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section>
+        <div class="section-title">
+            <h2>Our Educational Approach</h2>
+            <p>We focus on mastery, follow-up, and suitable progression for each level</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px;">
+            
+            <div style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-book-reader"></i>
+                </div>
+                <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--text-main);">Direct Recitation & Correction</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">Face-to-face learning based on accurate recitation and correction</p>
+            </div>
+
+            <div style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-sync"></i>
+                </div>
+                <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--text-main);">Continuous Revision</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">A revision system that strengthens memorization and reduces forgetting</p>
+            </div>
+
+            <div style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-brain"></i>
+                </div>
+                <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--text-main);">Understanding & Progression</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">Level-appropriate progression with simplified rules and skill development</p>
+            </div>
+
+            <div style="background: var(--bg-card); padding: 35px; border-radius: 20px; text-align: center; box-shadow: var(--shadow-md);">
+                <div style="width: 80px; height: 80px; background: var(--gradient-gold); border-radius: 50%; display: flex; justify-content: center; align-items: center; margin: 0 auto 20px; font-size: 2.5rem; color: white;">
+                    <i class="fas fa-chart-line"></i>
+                </div>
+                <h3 style="font-size: 1.4rem; margin-bottom: 15px; color: var(--text-main);">Periodic Assessment</h3>
+                <p style="color: var(--text-muted); line-height: 1.8;">Regular assessment to determine level and track progress</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         STATISTICS SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="stats-section">
+        <div class="section-title">
+            <h2 style="color: white;">Numbers That Speak</h2>
+            <p style="color: rgba(255,255,255,0.8);">Achievements we are proud of and strive to grow</p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-item">
+                <i class="fas fa-user-graduate"></i>
+                <div class="stat-number" data-target="500">0+</div>
+                <div class="stat-label">Students</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-users"></i>
+                <div class="stat-number" data-target="1200">0+</div>
+                <div class="stat-label">Pilgrims</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-chalkboard-teacher"></i>
+                <div class="stat-number" data-target="25">0+</div>
+                <div class="stat-label">Teachers</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-award"></i>
+                <div class="stat-number" data-target="150">0+</div>
+                <div class="stat-label">Track Participants</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-calendar-alt"></i>
+                <div class="stat-number" data-target="10">0+</div>
+                <div class="stat-label">Years of Experience</div>
+            </div>
+
+            <div class="stat-item">
+                <i class="fas fa-certificate"></i>
+                <div class="stat-number" data-target="80">0+</div>
+                <div class="stat-label">Advanced Levels / Ijazah</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         PARTNERSHIPS
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="section-alt">
+        <div class="section-title">
+            <h2>Our Scope</h2>
+            <p>We focus on quality, follow-up, and organized service</p>
+        </div>
+
+        <div style="max-width: 800px; margin: 0 auto;">
+            <div style="background: var(--bg-card); padding: 45px; border-radius: 25px; box-shadow: var(--shadow-md); text-align: center;">
+                <ul style="list-style: none; padding: 0;">
+                    <li style="font-size: 1.2rem; padding: 20px; border-bottom: 1px solid var(--bg-section); display: flex; align-items: center; gap: 20px;">
+                        <i class="fas fa-handshake" style="color: var(--secondary); font-size: 2rem;"></i>
+                        <span>Qur’an and Tajweed education with clear tracks for adults and children (+5 years)</span>
+                    </li>
+                    <li style="font-size: 1.2rem; padding: 20px; border-bottom: 1px solid var(--bg-section); display: flex; align-items: center; gap: 20px;">
+                        <i class="fas fa-handshake" style="color: var(--secondary); font-size: 2rem;"></i>
+                        <span>Scientific courses available to everyone with progressive methodology</span>
+                    </li>
+                    <li style="font-size: 1.2rem; padding: 20px; border-bottom: 1px solid var(--bg-section); display: flex; align-items: center; gap: 20px;">
+                        <i class="fas fa-handshake" style="color: var(--secondary); font-size: 2rem;"></i>
+                        <span>Organized Hajj & Umrah services with careful attention to pilgrims’ needs</span>
+                    </li>
+                    <li style="font-size: 1.2rem; padding: 20px; display: flex; align-items: center; gap: 20px;">
+                        <i class="fas fa-handshake" style="color: var(--secondary); font-size: 2rem;"></i>
+                        <span>Follow-up and periodic assessment to improve performance and determine level</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         CTA SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section style="background: var(--gradient-primary); padding: 80px 8%; text-align: center; color: white;">
+        <h2 style="font-family: 'Amiri', serif; font-size: 3rem; margin-bottom: 20px;">Ready to Join Us?</h2>
+        <p style="font-size: 1.3rem; margin-bottom: 40px;">Choose your track… and we will help you determine your level and start your learning journey</p>
+        <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+            <a href="contact-en.html" class="btn-primary">
+                <i class="fas fa-pen"></i> Register Now
+            </a>
+            <a href="team-en.html" class="btn-secondary">
+                <i class="fas fa-users"></i> Meet Our Team
+            </a>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════════════════════════════ -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About the Academy</h3>
+                <p>
+                    Dar Al-Hedaya Academy provides Qur’an education and Tajweed with clear tracks for adults and children (+5 years),
+                    scientific courses, and Hajj & Umrah services for pilgrims.
+                </p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1ByHibZ3Ei/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1BeixxAM49/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/201023231780" target="_blank" class="social-icon" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index-en.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="services-en.html"><i class="fas fa-hands-helping"></i> Services</a></li>
+                    <li><a href="packages-en.html"><i class="fas fa-tags"></i> Packages</a></li>
+                    <li><a href="about-en.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="team-en.html"><i class="fas fa-users"></i> Our Team</a></li>
+                    <li><a href="faq-en.html"><i class="fas fa-circle-question"></i> FAQ</a></li>
+                    <li><a href="contact-en.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="services-en.html#quran"><i class="fas fa-book-quran"></i> Qur’an Services</a></li>
+                    <li><a href="services-en.html#courses"><i class="fas fa-layer-group"></i> Scientific Courses</a></li>
+                    <li><a href="services-en.html#hajj"><i class="fas fa-kaaba"></i> Hajj & Umrah</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact</h3>
+                <ul class="footer-links">
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201023231780">01023231780</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201118330582">01118330582</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:anawbs028@gmail.com">anawbs028@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>All rights reserved &copy; 2026 Dar Al-Hedaya Academy | Designed & Developed by 
+                <a href="https://aaahub.online" target="_blank">AAA Hub</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+</html>

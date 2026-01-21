@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Browse photos and videos from Dar Al-Hidaya Academy events, activities, and trips">
+    <meta name="keywords" content="gallery, photos, videos, events, Dar Al-Hidaya Academy">
+    <meta name="author" content="AAA Hub">
+    <title>Gallery | Dar Al-Hidaya Academy</title>
+    
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <link rel="stylesheet" href="style.css">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* ===== Gallery Page Local Styles (Original) ===== */
+        :root{
+            --gallery-gap: 24px;
+            --card-radius: 20px;
+        }
+
+        .gallery-filters{
+            display:flex;
+            justify-content:center;
+            flex-wrap:wrap;
+            gap:12px;
+            margin: 35px auto 0;
+            padding: 0 8%;
+        }
+
+        .filter-btn{
+            background: rgba(255,255,255,0.08);
+            color: var(--text-main);
+            border: 1px solid rgba(255,255,255,0.12);
+            padding: 12px 18px;
+            border-radius: 999px;
+            cursor:pointer;
+            transition: var(--transition-fast);
+            font-weight:600;
+            display:flex;
+            align-items:center;
+            gap:10px;
+            backdrop-filter: blur(10px);
+        }
+
+        .filter-btn i{
+            color: var(--secondary);
+        }
+
+        .filter-btn.active{
+            background: var(--gradient-gold);
+            color: #fff;
+            border-color: transparent;
+            box-shadow: var(--shadow-md);
+            transform: translateY(-2px);
+        }
+
+        .filter-btn.active i{
+            color:#fff;
+        }
+
+        .filter-btn:hover{
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .filter-btn.active:hover{
+            background: var(--secondary);
+        }
+
+        .gallery-grid{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: var(--gallery-gap);
+            padding: 0 8%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .gallery-card{
+            background: var(--bg-card);
+            border-radius: var(--card-radius);
+            overflow:hidden;
+            box-shadow: var(--shadow-md);
+            cursor:pointer;
+            transition: var(--transition-fast);
+            position:relative;
+        }
+
+        .gallery-card:hover{
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .gallery-media{
+            position:relative;
+            height: 240px;
+            background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+            overflow:hidden;
+        }
+
+        .gallery-media img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            display:block;
+            transition: 0.6s ease;
+        }
+
+        .gallery-card:hover .gallery-media img{
+            transform: scale(1.08);
+        }
+
+        .gallery-badge{
+            position:absolute;
+            top:14px;
+            right:14px;
+            background: rgba(0,0,0,0.55);
+            color:#fff;
+            padding:8px 12px;
+            border-radius: 999px;
+            font-size:0.85rem;
+            display:flex;
+            align-items:center;
+            gap:8px;
+            backdrop-filter: blur(6px);
+            z-index:2;
+        }
+
+        .gallery-overlay-icon{
+            position:absolute;
+            inset:0;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: rgba(0,0,0,0.35);
+            opacity:0;
+            transition: 0.35s ease;
+            z-index:1;
+        }
+
+        .gallery-overlay-icon i{
+            font-size:2.4rem;
+            color:#fff;
+            filter: drop-shadow(0 10px 25px rgba(0,0,0,0.35));
+        }
+
+        .gallery-card:hover .gallery-overlay-icon{
+            opacity:1;
+        }
+
+        .gallery-info{
+            padding: 22px 22px 24px;
+        }
+
+        .gallery-info h3{
+            color: var(--text-main);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .gallery-info p{
+            color: var(--text-muted);
+            line-height: 1.9;
+            font-size: 0.98rem;
+        }
+
+        /* Videos */
+        .video-grid{
+            display:grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 26px;
+            padding: 0 8%;
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .video-card{
+            background: var(--bg-card);
+            border-radius: 22px;
+            overflow:hidden;
+            box-shadow: var(--shadow-md);
+            transition: var(--transition-fast);
+        }
+
+        .video-card:hover{
+            transform: translateY(-10px);
+            box-shadow: var(--shadow-lg);
+        }
+
+        .video-media{
+            position:relative;
+            height: 240px;
+            overflow:hidden;
+            background: linear-gradient(135deg, rgba(255,255,255,0.06), rgba(255,255,255,0.02));
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .video-media img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            display:block;
+            transition: 0.6s ease;
+        }
+
+        .video-card:hover .video-media img{
+            transform: scale(1.08);
+        }
+
+        .video-play{
+            position:absolute;
+            inset:0;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            background: rgba(0,0,0,0.35);
+        }
+
+        .video-play i{
+            font-size: 4.2rem;
+            color: rgba(255,255,255,0.92);
+            filter: drop-shadow(0 10px 25px rgba(0,0,0,0.35));
+        }
+
+        .video-duration{
+            position:absolute;
+            bottom: 14px;
+            left: 14px;
+            background: rgba(0,0,0,0.55);
+            color:#fff;
+            padding:8px 12px;
+            border-radius: 999px;
+            font-size:0.85rem;
+            display:flex;
+            align-items:center;
+            gap:8px;
+            backdrop-filter: blur(6px);
+        }
+
+        .video-info{
+            padding: 22px 22px 24px;
+        }
+
+        .video-info h3{
+            color: var(--text-main);
+            font-size: 1.2rem;
+            margin-bottom: 10px;
+            font-weight: 800;
+        }
+
+        .video-info p{
+            color: var(--text-muted);
+            line-height: 1.9;
+            font-size: 0.98rem;
+            margin-bottom: 18px;
+        }
+
+        /* Modals */
+        .image-modal,
+        .video-modal{
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.75);
+            display:none;
+            justify-content:center;
+            align-items:center;
+            padding: 18px;
+            z-index: 9999;
+        }
+
+        .image-modal.show,
+        .video-modal.show{
+            display:flex;
+        }
+
+        .image-modal-content,
+        .video-modal-content{
+            width: min(980px, 100%);
+            background: var(--bg-card);
+            border-radius: 18px;
+            overflow:hidden;
+            box-shadow: var(--shadow-lg);
+            position:relative;
+        }
+
+        .image-modal-close,
+        .video-modal-close{
+            position:absolute;
+            top: 12px;
+            left: 12px;
+            width: 44px;
+            height: 44px;
+            border-radius: 999px;
+            background: rgba(0,0,0,0.55);
+            color:#fff;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-size: 1.6rem;
+            cursor:pointer;
+            z-index:2;
+        }
+
+        .image-modal-content img{
+            width:100%;
+            height:auto;
+            display:block;
+            max-height: 70vh;
+            object-fit: contain;
+            background: #000;
+        }
+
+        .image-modal-info,
+        .video-modal-info{
+            padding: 18px 20px 22px;
+        }
+
+        .image-modal-info h3,
+        .video-modal-info h3{
+            color: var(--text-main);
+            font-size: 1.2rem;
+            margin-bottom: 8px;
+            font-weight: 800;
+        }
+
+        .image-modal-info p,
+        .video-modal-info p{
+            color: var(--text-muted);
+            line-height: 1.9;
+        }
+
+        .video-modal-content video{
+            width:100%;
+            height:auto;
+            display:block;
+            max-height: 70vh;
+            background: #000;
+        }
+
+        @media (max-width: 768px){
+            .gallery-grid, .video-grid{ padding: 0 5%; }
+            .gallery-media, .video-media{ height: 220px; }
+        }
+
+        @media (max-width: 480px){
+            .gallery-grid, .video-grid{ padding: 0 4%; }
+            .gallery-media, .video-media{ height: 210px; }
+            .filter-btn{ width:100%; justify-content:center; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="loading-screen">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">Loading...</p>
+    </div>
+
+    <nav id="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Dar Al-Hidaya Academy Logo">
+        </div>
+
+        <div class="nav-links">
+            <a href="index-en.html">Home</a>
+            <a href="services-en.html">Services</a>
+            <a href="packages-en.html">Packages</a>
+            <a href="about-en.html">About Us</a>
+            <a href="team-en.html">Our Team</a>
+            <a href="gallery-en.html" class="active">Gallery</a>
+            <a href="faq-en.html">FAQ</a>
+            <a href="contact-en.html">Contact</a>
+        </div>
+
+        <div class="nav-controls">
+            <button class="icon-btn" id="theme-toggle" title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="icon-btn" onclick="switchLanguage('ar')" title="العربية">
+                <i class="fas fa-language"></i>
+            </button>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero-video-container">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-video.mp4" type="video/mp4">
+            Your browser does not support video
+        </video>
+        
+        <div class="hero-overlay">
+            <h1>Gallery</h1>
+            <p>Explore photos and videos from Dar Al-Hidaya Academy events and Hajj & Umrah trips</p>
+            <div class="hero-buttons">
+                <a href="#photo-gallery" class="btn-primary">
+                    <i class="fas fa-images"></i> Photo Gallery
+                </a>
+                <a href="#videos" class="btn-secondary">
+                    <i class="fas fa-video"></i> Video Gallery
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-alt">
+        <div class="section-title">
+            <h2>Explore Content</h2>
+            <p>Browse photos and videos by category</p>
+        </div>
+
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">
+                <i class="fas fa-th"></i> All
+            </button>
+            <button class="filter-btn" data-filter="quran">
+                <i class="fas fa-book-quran"></i> Holy Quran
+            </button>
+            <button class="filter-btn" data-filter="hajj">
+                <i class="fas fa-kaaba"></i> Hajj & Umrah
+            </button>
+            <button class="filter-btn" data-filter="events">
+                <i class="fas fa-calendar-alt"></i> Events
+            </button>
+        </div>
+    </section>
+
+    <section id="photo-gallery">
+        <div class="section-title">
+            <h2>Photo Gallery</h2>
+            <p>Special moments from Academy events and Hajj & Umrah trips</p>
+        </div>
+
+        <div class="gallery-grid">
+
+            <div class="gallery-card gallery-item quran"
+                 data-category="quran"
+                 data-title="Quran Memorization Circle"
+                 data-caption="Academy students in the morning memorization circle"
+                 data-full="1.jpg">
+                <div class="gallery-media">
+                    <img src="1.jpg" alt="Quran Memorization Circle">
+                    <div class="gallery-badge"><i class="fas fa-image"></i> Photo</div>
+                    <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Quran Memorization Circle</h3>
+                    <p>Academy students in the morning memorization circle</p>
+                </div>
+            </div>
+
+            <div class="gallery-card gallery-item hajj"
+                 data-category="hajj"
+                 data-title="Umrah Trip"
+                 data-caption="Highlights from the Umrah trip and pilgrim services"
+                 data-full="2.jpg">
+                <div class="gallery-media">
+                    <img src="2.jpg" alt="Umrah Trip">
+                    <div class="gallery-badge"><i class="fas fa-image"></i> Photo</div>
+                    <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Umrah Trip</h3>
+                    <p>Highlights from the Umrah trip and pilgrim services</p>
+                </div>
+            </div>
+
+            <div class="gallery-card gallery-item events"
+                 data-category="events"
+                 data-title="Annual Quran Competition"
+                 data-caption="Competition atmosphere in Quran memorization"
+                 data-full="3.jpg">
+                <div class="gallery-media">
+                    <img src="3.jpg" alt="Annual Quran Competition">
+                    <div class="gallery-badge"><i class="fas fa-image"></i> Photo</div>
+                    <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Annual Quran Competition</h3>
+                    <p>Competition atmosphere in Quran memorization</p>
+                </div>
+            </div>
+
+            <div class="gallery-card gallery-item events"
+                 data-category="events"
+                 data-title="Award Ceremony"
+                 data-caption="Honoring distinguished students and awarding certificates"
+                 data-full="4.jpg">
+                <div class="gallery-media">
+                    <img src="4.jpg" alt="Award Ceremony">
+                    <div class="gallery-badge"><i class="fas fa-image"></i> Photo</div>
+                    <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Award Ceremony</h3>
+                    <p>Honoring distinguished students and awarding certificates</p>
+                </div>
+            </div>
+
+            <div class="gallery-card gallery-item quran"
+                 data-category="quran"
+                 data-title="Tajweed Lesson"
+                 data-caption="Explaining Tajweed rules and correcting recitation"
+                 data-full="5.jpg">
+                <div class="gallery-media">
+                    <img src="5.jpg" alt="Tajweed Lesson">
+                    <div class="gallery-badge"><i class="fas fa-image"></i> Photo</div>
+                    <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Tajweed Lesson</h3>
+                    <p>Explaining Tajweed rules and correcting recitation</p>
+                </div>
+            </div>
+
+            <div class="gallery-card gallery-item hajj"
+                 data-category="hajj"
+                 data-title="Hajj & Umrah Services"
+                 data-caption="Comprehensive follow-up and services for pilgrims"
+                 data-full="6.jpg">
+                <div class="gallery-media">
+                    <img src="6.jpg" alt="Hajj & Umrah Services">
+                    <div class="gallery-badge"><i class="fas fa-image"></i> Photo</div>
+                    <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Hajj & Umrah Services</h3>
+                    <p>Comprehensive follow-up and services for pilgrims</p>
+                </div>
+            </div>
+
+            <div class="gallery-card gallery-item events"
+                 data-category="events"
+                 data-title="Educational Event"
+                 data-caption="Interactive educational activities and programs"
+                 data-full="7.jpg">
+                <div class="gallery-media">
+                    <img src="7.jpg" alt="Educational Event">
+                    <div class="gallery-badge"><i class="fas fa-image"></i> Photo</div>
+                    <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Educational Event</h3>
+                    <p>Interactive educational activities and programs</p>
+                </div>
+            </div>
+
+            <div class="gallery-card gallery-item quran"
+                 data-category="quran"
+                 data-title="Certificates & Ijazahs"
+                 data-caption="Student achievements and certificates of excellence"
+                 data-full="8.jpg">
+                <div class="gallery-media">
+                    <img src="8.jpg" alt="Certificates & Ijazahs">
+                    <div class="gallery-badge"><i class="fas fa-image"></i> Photo</div>
+                    <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Certificates & Ijazahs</h3>
+                    <p>Student achievements and certificates of excellence</p>
+                </div>
+            </div>
+
+            <div class="gallery-card gallery-item quran"
+                 data-category="quran"
+                 data-title="Kids Program"
+                 data-caption="Specialized program for kids memorization (5+ years)"
+                 data-full="9.jpg">
+                <div class="gallery-media">
+                    <img src="9.jpg" alt="Kids Program">
+                    <div class="gallery-badge"><i class="fas fa-image"></i> Photo</div>
+                    <div class="gallery-overlay-icon"><i class="fas fa-expand"></i></div>
+                </div>
+                <div class="gallery-info">
+                    <h3>Kids Program</h3>
+                    <p>Specialized program for kids memorization (5+ years)</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="videos" class="section-alt">
+        <div class="section-title">
+            <h2>Video Gallery</h2>
+            <p>Organized display with a professional look — thumbnails can be replaced later</p>
+        </div>
+
+        <div class="video-grid">
+
+            <div class="video-card">
+                <div class="video-media" data-video="1.mp4" data-title="Academy Tour" data-caption="A quick look at the study atmosphere and programs">
+                    <img src="video-1.jpg" alt="Academy Tour" onerror="this.style.display='none';this.parentElement.querySelector('.fallback-icon').style.display='block';">
+                    <i class="fas fa-video fallback-icon" style="display:none;font-size:4.6rem;color:rgba(255,255,255,0.35);"></i>
+                    <div class="video-play"><i class="fas fa-play-circle"></i></div>
+                    <div class="video-duration"><i class="fas fa-clock"></i> 5:30</div>
+                </div>
+                <div class="video-info">
+                    <h3>Academy Tour</h3>
+                    <p>A quick look at the study atmosphere and programs</p>
+                    <button class="btn-outline">
+                        <i class="fas fa-play"></i> Watch Video
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="video-media" data-video="2.mp4" data-title="Award Ceremony" data-caption="Highlights from honoring distinguished students">
+                    <img src="video-2.jpg" alt="Award Ceremony" onerror="this.style.display='none';this.parentElement.querySelector('.fallback-icon').style.display='block';">
+                    <i class="fas fa-video fallback-icon" style="display:none;font-size:4.6rem;color:rgba(255,255,255,0.35);"></i>
+                    <div class="video-play"><i class="fas fa-play-circle"></i></div>
+                    <div class="video-duration"><i class="fas fa-clock"></i> 3:10</div>
+                </div>
+                <div class="video-info">
+                    <h3>Award Ceremony</h3>
+                    <p>Highlights from honoring distinguished students</p>
+                    <button class="btn-outline">
+                        <i class="fas fa-play"></i> Watch Video
+                    </button>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="video-media" data-video="3.mp4" data-title="Umrah Trip" data-caption="Summary of the Umrah trip and pilgrim services">
+                    <img src="video-3.jpg" alt="Umrah Trip" onerror="this.style.display='none';this.parentElement.querySelector('.fallback-icon').style.display='block';">
+                    <i class="fas fa-video fallback-icon" style="display:none;font-size:4.6rem;color:rgba(255,255,255,0.35);"></i>
+                    <div class="video-play"><i class="fas fa-play-circle"></i></div>
+                    <div class="video-duration"><i class="fas fa-clock"></i> 4:25</div>
+                </div>
+                <div class="video-info">
+                    <h3>Umrah Trip</h3>
+                    <p>Summary of the Umrah trip and pilgrim services</p>
+                    <button class="btn-outline">
+                        <i class="fas fa-play"></i> Watch Video
+                    </button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <div class="image-modal" id="imageModal">
+        <div class="image-modal-content">
+            <span class="image-modal-close" id="closeImageModal">&times;</span>
+            <img id="modalImage" src="" alt="">
+            <div class="image-modal-info">
+                <h3 id="modalTitle"></h3>
+                <p id="modalCaption"></p>
+            </div>
+        </div>
+    </div>
+
+    <div class="video-modal" id="videoModal">
+        <div class="video-modal-content">
+            <span class="video-modal-close" id="closeVideoModal">&times;</span>
+            <video id="modalVideo" controls>
+                <source src="" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-modal-info">
+                <h3 id="videoTitle"></h3>
+                <p id="videoCaption"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About the Academy</h3>
+                <p>Dar Al-Hidaya Academy for Quran education, Tajweed, and Ijazah, along with Hajj & Umrah services for pilgrims.</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1ByHibZ3Ei/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1BeixxAM49/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/201023231780" target="_blank" class="social-icon" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index-en.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="services-en.html"><i class="fas fa-hands-helping"></i> Services</a></li>
+                    <li><a href="packages-en.html"><i class="fas fa-tags"></i> Packages</a></li>
+                    <li><a href="about-en.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="team-en.html"><i class="fas fa-users"></i> Our Team</a></li>
+                    <li><a href="contact-en.html"><i class="fas fa-envelope"></i> Contact</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                    <li><i class="fas fa-phone"></i> <a href="tel:+201023231780">01023231780</a></li>
+                    <li><i class="fas fa-phone"></i> <a href="tel:+201118330582">01118330582</a></li>
+                    <li><i class="fas fa-envelope"></i> <a href="mailto:anawbs028@gmail.com">anawbs028@gmail.com</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>All Rights Reserved &copy; 2026 Dar Al-Hidaya Academy | Designed & Developed by
+                <a href="https://aaahub.online" target="_blank">AAA Hub</a>
+            </p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+
+    <script>
+        // Filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', function() {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                this.classList.add('active');
+
+                const filter = this.getAttribute('data-filter');
+
+                galleryItems.forEach(item => {
+                    if (filter === 'all' || item.classList.contains(filter)) {
+                        item.style.display = 'block';
+                        item.style.animation = 'fadeInUp 0.5s ease forwards';
+                    } else {
+                        item.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        // Image Modal
+        const imageModal = document.getElementById('imageModal');
+        const modalImage = document.getElementById('modalImage');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalCaption = document.getElementById('modalCaption');
+        const closeImageModal = document.getElementById('closeImageModal');
+
+        document.querySelectorAll('.gallery-card').forEach(card => {
+            card.addEventListener('click', function() {
+                const fullImg = this.getAttribute('data-full');
+                const title = this.getAttribute('data-title');
+                const caption = this.getAttribute('data-caption');
+
+                modalImage.src = fullImg;
+                modalTitle.textContent = title;
+                modalCaption.textContent = caption;
+
+                imageModal.classList.add('show');
+            });
+        });
+
+        closeImageModal.addEventListener('click', () => imageModal.classList.remove('show'));
+        imageModal.addEventListener('click', (e) => {
+            if (e.target === imageModal) imageModal.classList.remove('show');
+        });
+
+        // Video Modal
+        const videoModal = document.getElementById('videoModal');
+        const modalVideo = document.getElementById('modalVideo');
+        const videoTitle = document.getElementById('videoTitle');
+        const videoCaption = document.getElementById('videoCaption');
+        const closeVideoModal = document.getElementById('closeVideoModal');
+
+        document.querySelectorAll('.video-media').forEach(videoCard => {
+            videoCard.addEventListener('click', function() {
+                const videoSrc = this.getAttribute('data-video');
+                const title = this.getAttribute('data-title');
+                const caption = this.getAttribute('data-caption');
+
+                modalVideo.querySelector('source').src = videoSrc;
+                modalVideo.load();
+
+                videoTitle.textContent = title;
+                videoCaption.textContent = caption;
+
+                videoModal.classList.add('show');
+            });
+        });
+
+        closeVideoModal.addEventListener('click', () => {
+            videoModal.classList.remove('show');
+            modalVideo.pause();
+        });
+
+        videoModal.addEventListener('click', (e) => {
+            if (e.target === videoModal) {
+                videoModal.classList.remove('show');
+                modalVideo.pause();
+            }
+        });
+    </script>
+
+</body>
+</html>

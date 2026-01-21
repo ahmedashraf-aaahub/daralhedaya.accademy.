@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Meet the distinguished team at Dar Al-Hidaya Academy, including certified Quran teachers and scientific supervisors">
+    <meta name="keywords" content="team, Quran teachers, certified reciters, Dar Al-Hidaya Academy, Ijazah, Qiraat, Tajweed">
+    <meta name="author" content="AAA Hub">
+    <title>Our Team | Dar Al-Hidaya Academy</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+    
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         LOADING SCREEN
+         ═══════════════════════════════════════════════════════════════════ -->
+    <div class="loading-screen">
+        <div class="loading-spinner"></div>
+        <p class="loading-text">Loading...</p>
+    </div>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         NAVIGATION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <nav id="navbar">
+        <div class="logo">
+            <img src="logo.png" alt="Dar Al-Hidaya Academy Logo">
+        </div>
+
+        <div class="nav-links">
+            <a href="index-en.html">Home</a>
+            <a href="services-en.html">Services</a>
+            <a href="packages-en.html">Packages</a>
+            <a href="about-en.html">About Us</a>
+            <a href="team-en.html" class="active">Our Team</a>
+            <a href="gallery-en.html">Gallery</a>
+            <a href="faq-en.html">FAQ</a>
+            <a href="contact-en.html">Contact Us</a>
+        </div>
+
+        <div class="nav-controls">
+            <button class="icon-btn" id="theme-toggle" title="Toggle Theme">
+                <i class="fas fa-moon"></i>
+            </button>
+            <button class="icon-btn" onclick="switchLanguage('ar')" title="العربية">
+                <i class="fas fa-language"></i>
+            </button>
+            <div class="menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         HERO SECTION - VIDEO BACKGROUND
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="hero-video-container">
+        <video class="hero-video" autoplay muted loop playsinline>
+            <source src="hero-video.mp4" type="video/mp4">
+            Your browser does not support video
+        </video>
+        
+        <div class="hero-overlay">
+            <h1>Our Team</h1>
+            <p>A distinguished team of certified Quran teachers and scientific supervisors serving the Book of Allah and the Guests of Allah</p>
+            <div class="hero-buttons">
+                <a href="#teachers" class="btn-primary">
+                    <i class="fas fa-users"></i> Meet the Team
+                </a>
+                <a href="contact-en.html" class="btn-secondary">
+                    <i class="fas fa-phone"></i> Contact Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         TEAM INTRO
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section class="section-alt">
+        <div class="section-title">
+            <h2>A Distinguished Quranic Team</h2>
+            <p>We are proud of a scientific and practical team combining Ijazah, experience, and continuous follow-up</p>
+        </div>
+
+        <div style="max-width: 900px; margin: 0 auto; text-align: center;">
+            <p style="font-size: 1.2rem; line-height: 2; color: var(--text-main); margin-bottom: 25px;">
+                At Dar Al-Hidaya Academy, we rely on an elite group of certified scholars and teachers in Qiraat and Tajweed, with practical experience in memorization
+                and teaching children, women, and adults, as well as structured tracks for Ijazah, Qiraat, and Islamic courses.
+            </p>
+            <p style="font-size: 1.1rem; line-height: 1.9; color: var(--text-muted);">
+                Our mission is to build a loving relationship between the student and the Holy Quran, delivering disciplined education with a simplified approach and precise follow-up for every learner.
+            </p>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         TEAM STATISTICS
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section>
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 30px; max-width: 1200px; margin: 0 auto;">
+            
+            <div class="stat-card" style="background: var(--gradient-primary); padding: 40px; border-radius: 20px; text-align: center; color: white; box-shadow: var(--shadow-md);">
+                <i class="fas fa-user-tie" style="font-size: 3.5rem; margin-bottom: 20px; opacity: 0.9;"></i>
+                <h3 style="font-size: 3rem; font-weight: bold; margin-bottom: 10px;">5</h3>
+                <p style="font-size: 1.2rem; opacity: 0.95;">Key Profiles</p>
+            </div>
+
+            <div class="stat-card" style="background: var(--gradient-gold); padding: 40px; border-radius: 20px; text-align: center; color: white; box-shadow: var(--shadow-md);">
+                <i class="fas fa-certificate" style="font-size: 3.5rem; margin-bottom: 20px; opacity: 0.9;"></i>
+                <h3 style="font-size: 3rem; font-weight: bold; margin-bottom: 10px;">Ijazah</h3>
+                <p style="font-size: 1.2rem; opacity: 0.95;">In Hafs, Shu‘bah, and other Riwayat</p>
+            </div>
+
+            <div class="stat-card" style="background: linear-gradient(135deg, #28a745, #218838); padding: 40px; border-radius: 20px; text-align: center; color: white; box-shadow: var(--shadow-md);">
+                <i class="fas fa-book-quran" style="font-size: 3.5rem; margin-bottom: 20px; opacity: 0.9;"></i>
+                <h3 style="font-size: 3rem; font-weight: bold; margin-bottom: 10px;">5+ Years</h3>
+                <p style="font-size: 1.2rem; opacity: 0.95;">Proven Experience</p>
+            </div>
+
+            <div class="stat-card" style="background: linear-gradient(135deg, #8e44ad, #9b59b6); padding: 40px; border-radius: 20px; text-align: center; color: white; box-shadow: var(--shadow-md);">
+                <i class="fas fa-globe" style="font-size: 3.5rem; margin-bottom: 20px; opacity: 0.9;"></i>
+                <h3 style="font-size: 3rem; font-weight: bold; margin-bottom: 10px;">Onsite + Online</h3>
+                <p style="font-size: 1.2rem; opacity: 0.95;">Services in Egypt and abroad</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         LEAD INSTRUCTORS
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section id="teachers" class="section-alt">
+        <div class="section-title">
+            <h2>Key Profiles</h2>
+            <p>An elite group of certified Quran teachers and scientific supervisors</p>
+        </div>
+
+        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 35px;">
+            
+            <!-- Teacher 1 -->
+            <div class="team-card" style="background: var(--bg-card); border-radius: 25px; overflow: hidden; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="height: 300px; background: linear-gradient(135deg, var(--primary), var(--secondary)); display: flex; justify-content: center; align-items: center; position: relative;">
+                    <img src="sheikh-mohamed-abdelhamid.jpg" alt="Sheikh Mohamed Abdelhamid Ali" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.55));"></div>
+                    <div style="position: absolute; top: 20px; right: 20px; background: rgba(255,255,255,0.95); padding: 8px 15px; border-radius: 20px; font-size: 0.9rem; font-weight: 600; color: var(--primary);">
+                        <i class="fas fa-star"></i> CEO & Co-founder
+                    </div>
+                </div>
+                <div style="padding: 35px;">
+                    <h3 style="font-size: 1.6rem; margin-bottom: 10px; color: var(--text-main);">Sheikh Mohamed Abdelhamid Ali</h3>
+                    <p style="color: var(--secondary); font-size: 1.1rem; margin-bottom: 20px; font-weight: 600;">
+                        <i class="fas fa-book-quran"></i> General Supervisor & Branch Supervisor
+                    </p>
+                    <ul style="list-style: none; padding: 0; margin-bottom: 25px; color: var(--text-muted); line-height: 2;">
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> BA in Usul Al-Din (Al-Azhar) + Master’s Researcher</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Ijazah: Hafs, Shu‘bah, Warsh, Ibn Kathir, and others</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Matn Ijazah: Tuhfat Al-Atfal, Al-Jazariyyah, Al-Khaqaniyyah…</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Onsite and online supervision of academy programs</li>
+                    </ul>
+                    <a href="contact-en.html" class="btn-outline" style="width: 100%; text-align: center;">
+                        <i class="fas fa-envelope"></i> Contact Him
+                    </a>
+                </div>
+            </div>
+
+            <!-- Teacher 2 -->
+            <div class="team-card" style="background: var(--bg-card); border-radius: 25px; overflow: hidden; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="height: 300px; background: linear-gradient(135deg, #8e44ad, #9b59b6); display: flex; justify-content: center; align-items: center; position: relative;">
+                    <img src="sheikh-mamdouh-deyab.jpg" alt="Sheikh Mamdouh Abdelmottalib Deyab Al-Qousi" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.55));"></div>
+                    <div style="position: absolute; top: 20px; right: 20px; background: rgba(255,255,255,0.95); padding: 8px 15px; border-radius: 20px; font-size: 0.9rem; font-weight: 600; color: #8e44ad;">
+                        <i class="fas fa-certificate"></i> Certified
+                    </div>
+                </div>
+                <div style="padding: 35px;">
+                    <h3 style="font-size: 1.6rem; margin-bottom: 10px; color: var(--text-main);">Sheikh Mamdouh Abdelmottalib Deyab Al-Qousi</h3>
+                    <p style="color: var(--secondary); font-size: 1.1rem; margin-bottom: 20px; font-weight: 600;">
+                        <i class="fas fa-award"></i> “Master of Azhar Texts” – Scientific Supervisor
+                    </p>
+                    <ul style="list-style: none; padding: 0; margin-bottom: 25px; color: var(--text-muted); line-height: 2;">
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Holder of Minor & Major Ten Qiraat (Al-‘Ashr)</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Scientific supervisor of Qiraat & Tajweed at Al-Azhar Riwaq (Qena)</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> BA in Quran Sciences (Al-Azhar) + Qiraat Institute</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Head of Ahl Al-Quran Association in Qous & Head of Iqra’ Center</li>
+                    </ul>
+                    <a href="contact-en.html" class="btn-outline" style="width: 100%; text-align: center;">
+                        <i class="fas fa-envelope"></i> Contact Him
+                    </a>
+                </div>
+            </div>
+
+            <!-- Teacher 3 -->
+            <div class="team-card" style="background: var(--bg-card); border-radius: 25px; overflow: hidden; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="height: 300px; background: linear-gradient(135deg, #28a745, #218838); display: flex; justify-content: center; align-items: center; position: relative;">
+                    <img src="sheikh-mohamed-abbas.jpg" alt="Sheikh Mohamed Abbas Mohamed Mohamed" style="width: 100%; height: 100%; object-fit: cover; display: block;">
+                    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0.15), rgba(0,0,0,0.55));"></div>
+                    <div style="position: absolute; top: 20px; right: 20px; background: rgba(255,255,255,0.95); padding: 8px 15px; border-radius: 20px; font-size: 0.9rem; font-weight: 600; color: #28a745;">
+                        <i class="fas fa-certificate"></i> Certified
+                    </div>
+                </div>
+                <div style="padding: 35px;">
+                    <h3 style="font-size: 1.6rem; margin-bottom: 10px; color: var(--text-main);">Sheikh Mohamed Abbas Mohamed Mohamed</h3>
+                    <p style="color: var(--secondary); font-size: 1.1rem; margin-bottom: 20px; font-weight: 600;">
+                        <i class="fas fa-book-quran"></i> Certified Reciter in Multiple Riwayat
+                    </p>
+                    <ul style="list-style: none; padding: 0; margin-bottom: 25px; color: var(--text-muted); line-height: 2;">
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Ijazah: Hafs, Shu‘bah, Qalun, Warsh, Ibn Kathir</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Matn Ijazah: Tuhfat Al-Atfal, Al-Jazariyyah, Nūniyyah Al-Sakhawi…</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Works in academy branches (onsite) and other Quran circles</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Focused on precision, talaqqi, and recitation correction</li>
+                    </ul>
+                    <a href="contact-en.html" class="btn-outline" style="width: 100%; text-align: center;">
+                        <i class="fas fa-envelope"></i> Contact Him
+                    </a>
+                </div>
+            </div>
+
+            <!-- Teacher 4 -->
+            <div class="team-card" style="background: var(--bg-card); border-radius: 25px; overflow: hidden; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="height: 300px; background: linear-gradient(135deg, #17a2b8, #138496); display: flex; justify-content: center; align-items: center; position: relative;">
+                    <i class="fas fa-female" style="font-size: 8rem; color: rgba(255,255,255,0.3);"></i>
+                    <div style="position: absolute; top: 20px; right: 20px; background: rgba(255,255,255,0.95); padding: 8px 15px; border-radius: 20px; font-size: 0.9rem; font-weight: 600; color: #17a2b8;">
+                        <i class="fas fa-certificate"></i> Certified
+                    </div>
+                </div>
+                <div style="padding: 35px;">
+                    <h3 style="font-size: 1.6rem; margin-bottom: 10px; color: var(--text-main);">Teacher Naira Mohamed Roshdy</h3>
+                    <p style="color: var(--secondary); font-size: 1.1rem; margin-bottom: 20px; font-weight: 600;">
+                        <i class="fas fa-child"></i> Specialist in Children & Women
+                    </p>
+                    <ul style="list-style: none; padding: 0; margin-bottom: 25px; color: var(--text-muted); line-height: 2;">
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Ijazah in Hafs & Shu‘bah + Ijazah in Tuhfat Al-Atfal</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Qiraat institute student + Illustrated Tajweed certificate</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> 4 years of experience in memorization and recitation correction</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Flexible learning environment based on patience and motivation</li>
+                    </ul>
+                    <a href="contact-en.html" class="btn-outline" style="width: 100%; text-align: center;">
+                        <i class="fas fa-envelope"></i> Contact Her
+                    </a>
+                </div>
+            </div>
+
+            <!-- Teacher 5 -->
+            <div class="team-card" style="background: var(--bg-card); border-radius: 25px; overflow: hidden; box-shadow: var(--shadow-md); transition: var(--transition-fast);">
+                <div style="height: 300px; background: linear-gradient(135deg, #dc3545, #c82333); display: flex; justify-content: center; align-items: center; position: relative;">
+                    <i class="fas fa-female" style="font-size: 8rem; color: rgba(255,255,255,0.3);"></i>
+                    <div style="position: absolute; top: 20px; right: 20px; background: rgba(255,255,255,0.95); padding: 8px 15px; border-radius: 20px; font-size: 0.9rem; font-weight: 600; color: #dc3545;">
+                        <i class="fas fa-certificate"></i> Certified
+                    </div>
+                </div>
+                <div style="padding: 35px;">
+                    <h3 style="font-size: 1.6rem; margin-bottom: 10px; color: var(--text-main);">Anfal Salama Abdelrahim Mohamed</h3>
+                    <p style="color: var(--secondary); font-size: 1.1rem; margin-bottom: 20px; font-weight: 600;">
+                        <i class="fas fa-laptop"></i> Onsite + Online Quran (Non-Arabic Speakers)
+                    </p>
+                    <ul style="list-style: none; padding: 0; margin-bottom: 25px; color: var(--text-muted); line-height: 2;">
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Ijazah in Hafs & Shu‘bah ‘an ‘Asim</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> BA in Usul Al-Din (Taibah University)</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Matn Ijazah: Tuhfat Al-Atfal, Al-Jazariyyah, and others</li>
+                        <li><i class="fas fa-check-circle" style="color: #28a745; margin-right: 8px;"></i> Works onsite at the academy + online with non-Arabic speakers</li>
+                    </ul>
+                    <a href="contact-en.html" class="btn-outline" style="width: 100%; text-align: center;">
+                        <i class="fas fa-envelope"></i> Contact Her
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         JOIN US SECTION
+         ═══════════════════════════════════════════════════════════════════ -->
+    <section>
+        <div style="background: var(--gradient-primary); padding: 80px 8%; border-radius: 30px; text-align: center; color: white; box-shadow: var(--shadow-lg);">
+            <i class="fas fa-hands-helping" style="font-size: 5rem; margin-bottom: 25px; opacity: 0.9;"></i>
+            <h2 style="font-family: 'Amiri', serif; font-size: 3rem; margin-bottom: 20px;">Want to Join Our Team?</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 40px; max-width: 800px; margin-left: auto; margin-right: auto; line-height: 1.9;">
+                If you have memorized the Holy Quran, hold an Ijazah, or have teaching experience in memorization and education, we would be glad to hear from you.
+                We welcome distinguished talents to serve the Book of Allah within a respectful and disciplined environment.
+            </p>
+            <div style="display: flex; gap: 20px; justify-content: center; flex-wrap: wrap;">
+                <a href="contact-en.html" class="btn-primary" style="background: white; color: var(--primary);">
+                    <i class="fas fa-paper-plane"></i> Send Your CV
+                </a>
+                <a href="tel:+201023231780" class="btn-secondary">
+                    <i class="fas fa-phone"></i> Call Us
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════════════════════════════ -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h3>About the Academy</h3>
+                <p>Dar Al-Hidaya Academy provides Quran memorization, Tajweed, and Ijazah programs, along with Hajj and Umrah services for the Guests of Allah, with scientific supervision and tracks suitable for adults and children (ages 5+).</p>
+                <div class="social-icons">
+                    <a href="https://www.facebook.com/share/1ByHibZ3Ei/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.facebook.com/share/1BeixxAM49/" target="_blank" class="social-icon" title="Facebook">
+                        <i class="fab fa-facebook"></i>
+                    </a>
+                    <a href="https://wa.me/201023231780" target="_blank" class="social-icon" title="WhatsApp">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index-en.html"><i class="fas fa-home"></i> Home</a></li>
+                    <li><a href="services-en.html"><i class="fas fa-hands-helping"></i> Services</a></li>
+                    <li><a href="packages-en.html"><i class="fas fa-tags"></i> Packages</a></li>
+                    <li><a href="about-en.html"><i class="fas fa-info-circle"></i> About Us</a></li>
+                    <li><a href="team-en.html"><i class="fas fa-users"></i> Our Team</a></li>
+                    <li><a href="contact-en.html"><i class="fas fa-envelope"></i> Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Our Services</h3>
+                <ul class="footer-links">
+                    <li><a href="services-en.html#quran-children"><i class="fas fa-book-quran"></i> Children Quran</a></li>
+                    <li><a href="services-en.html#quran-youth"><i class="fas fa-male"></i> Adult Quran (Men)</a></li>
+                    <li><a href="services-en.html#quran-adults"><i class="fas fa-female"></i> Adult Quran (Women)</a></li>
+                    <li><a href="services-en.html#ijazah"><i class="fas fa-certificate"></i> Ijazah & Qiraat</a></li>
+                    <li><a href="services-en.html#hajj-vip"><i class="fas fa-kaaba"></i> Hajj & Umrah</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h3>Contact Us</h3>
+                <ul class="footer-links">
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201023231780">01023231780</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-phone"></i>
+                        <a href="tel:+201118330582">01118330582</a>
+                    </li>
+                    <li>
+                        <i class="fas fa-envelope"></i>
+                        <a href="mailto:anawbs028@gmail.com">anawbs028@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>All rights reserved &copy; 2026 Dar Al-Hidaya Academy | Designed & Developed by
+                <a href="https://aaahub.online" target="_blank">AAA Hub</a>
+            </p>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+    <!-- Team Card Hover Effects -->
+    <script>
+        const teamCards = document.querySelectorAll('.team-card');
+        teamCards.forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-15px)';
+                this.style.boxShadow = 'var(--shadow-lg)';
+            });
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0)';
+                this.style.boxShadow = 'var(--shadow-md)';
+            });
+        });
+
+        // Stats Animation on Scroll
+        const statCards = document.querySelectorAll('.stat-card');
+        const observerOptions = {
+            threshold: 0.5
+        };
+
+        const observer = new IntersectionObserver(function(entries) {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.style.animation = 'fadeInUp 0.6s ease forwards';
+                }
+            });
+        }, observerOptions);
+
+        statCards.forEach(card => observer.observe(card));
+    </script>
+
+</body>
+</html>
